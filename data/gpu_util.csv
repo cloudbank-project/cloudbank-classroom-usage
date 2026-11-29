@@ -468,3 +468,8 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-11-27,emich,Eastern Michigan University,11.375,1.5,0.557,0.208,2,1
 2026-11-27,miamioh,Miami University,0.667,0.0,0.0,0.0,0,0
 2026-11-27,tntech,Tennessee Technological University,1.708,0.708,0.289,0.208,1,0
+2026-11-28,(no student),(no student),0.333,0.0,0.0,0.0,0,0
+2026-11-28,clarku,Clark University,3.167,0.333,0.167,0.0,1,1
+2026-11-28,elcamino,El Camino Community College,1.75,0.0,0.0,0.0,0,0
+2026-11-28,emich,Eastern Michigan University,5.375,0.167,0.035,0.0,0,0
+2026-11-28,monmouth,Monmouth University,0.542,0.083,0.048,0.0,0,0
