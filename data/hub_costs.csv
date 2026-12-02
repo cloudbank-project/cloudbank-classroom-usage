@@ -4705,3 +4705,67 @@ date,hub,college,gpu_pod_hours,cpu_gb_hours,gpu_usd,cpu_usd
 2026-11-29,tntech,Tennessee Technological University,0.0,22.64,0.0,0.3856
 2026-11-29,unc-chapel-hill,University of North Carolina at Chapel Hill,0.0,530.79,0.0,9.0411
 2026-11-29,york,"York College, CUNY",0.0,22.73,0.0,0.3871
+2026-11-30,bcc,Berkeley CC,0.0,24.8,0.0,0.5376
+2026-11-30,boise,Boise State University,0.0,20.76,0.0,0.4501
+2026-11-30,ccsf,Community College San Francisco,0.0,29.73,0.0,0.6446
+2026-11-30,chaffey,Chaffey College,0.0,16.54,0.0,0.3587
+2026-11-30,clarku,Clark University,50.92,3.49,28.9165,0.0757
+2026-11-30,cmu,Carnegie Mellon University,0.0,51.9,0.0,1.1252
+2026-11-30,csm,College of San Mateo,0.0,0.81,0.0,0.0175
+2026-11-30,demo,demo,0.0,0.09,0.0,0.0019
+2026-11-30,elcamino,El Camino Community College,1.08,49.57,0.6152,1.0748
+2026-11-30,emich,Eastern Michigan University,13.83,0.0,7.8562,0.0
+2026-11-30,epcc,El Paso Community College,0.0,0.09,0.0,0.0019
+2026-11-30,etsu,East Tennessee State,0.0,0.18,0.0,0.0039
+2026-11-30,evc,Evergreen Community College,0.0,33.25,0.0,0.721
+2026-11-30,fgcu,Florida Gulf Coast University,0.0,0.09,0.0,0.0019
+2026-11-30,foothill,Foothill Community College,0.0,33.91,0.0,0.7353
+2026-11-30,glendale,Glendale Community College,0.0,10.22,0.0,0.2217
+2026-11-30,golden,Golden West College,0.0,0.03,0.0,0.0007
+2026-11-30,greenriver,Green River College,3.83,1.61,2.177,0.0349
+2026-11-30,gwu,George Washington University,0.0,20.97,0.0,0.4547
+2026-11-30,high,High School,0.0,0.13,0.0,0.0029
+2026-11-30,hmc,Harvey Mudd College,0.0,0.04,0.0,0.001
+2026-11-30,humboldt,Cal Poly Humboldt,0.0,48.94,0.0,1.0612
+2026-11-30,iecc,Illinois Eastern Community Colleges,0.0,9.75,0.0,0.2115
+2026-11-30,iub,Indiana University Bloomington,0.0,0.02,0.0,0.0005
+2026-11-30,lacc,Los Angeles Community College,0.0,5.21,0.0,0.113
+2026-11-30,laney,Laney Community College,0.0,11.21,0.0,0.243
+2026-11-30,lbcc,Long Beach Community College,0.0,11.41,0.0,0.2474
+2026-11-30,maine,University of Maine,0.0,137.71,0.0,2.9858
+2026-11-30,marian,Marian University,0.0,0.09,0.0,0.0019
+2026-11-30,miracosta,MiraCosta College,0.0,3.31,0.0,0.0718
+2026-11-30,monmouth,Monmouth University,0.0,4.29,0.0,0.0931
+2026-11-30,moreno,Moreno Community College,0.0,5.54,0.0,0.12
+2026-11-30,nicc,Northeast Iowa Community College,0.0,0.04,0.0,0.001
+2026-11-30,nmsu,New Mexico State University,0.0,0.02,0.0,0.0005
+2026-11-30,norco,Norco Community College,0.0,5.5,0.0,0.1193
+2026-11-30,orangecoast,Orange Coast College,0.0,0.04,0.0,0.001
+2026-11-30,ornl,Oak Ridge National Laboratory,0.0,0.04,0.0,0.001
+2026-11-30,palomar,Palomar Community College,0.0,0.02,0.0,0.0005
+2026-11-30,pasadena,Pasadena Community College,0.0,6.38,0.0,0.1382
+2026-11-30,psu,Pennsylvania State University,0.0,9.66,0.0,0.2095
+2026-11-30,reedley,Reedley Community College,0.0,0.03,0.0,0.0007
+2026-11-30,riohondo,Rio Hondo Community College,0.0,0.03,0.0,0.0007
+2026-11-30,saddleback,SaddleBack Community College,0.0,8.52,0.0,0.1848
+2026-11-30,santiago,Santiago Canyon College,0.0,1.38,0.0,0.0298
+2026-11-30,sbcc,Santa Barbara City College,0.0,27.25,0.0,0.5908
+2026-11-30,shasta,Shasta College,0.0,0.04,0.0,0.001
+2026-11-30,sierra,Sierra Community College,0.0,0.47,0.0,0.0102
+2026-11-30,skyline,Skyline Community College,0.0,27.88,0.0,0.6046
+2026-11-30,smc,Santa Monica College,0.0,0.67,0.0,0.0146
+2026-11-30,sou,Southern Oregon University,0.0,13.24,0.0,0.2871
+2026-11-30,spelman,Spelman College,0.0,2.15,0.0,0.0466
+2026-11-30,srjc,Santa Rosa Junior College,0.0,9.33,0.0,0.2023
+2026-11-30,tntech,Tennessee Technological University,0.0,6.71,0.0,0.1455
+2026-11-30,toledo,University of Toledo,0.0,0.04,0.0,0.001
+2026-11-30,uams,University of Arkansas for Medical Sciences,0.0,7.78,0.0,0.1688
+2026-11-30,umd,University of Maryland,0.0,0.09,0.0,0.0019
+2026-11-30,unc-chapel-hill,University of North Carolina at Chapel Hill,0.0,1038.49,0.0,22.5166
+2026-11-30,uncw,University of North Carolina at Wilmington,0.0,0.04,0.0,0.001
+2026-11-30,und,University of North Dakota,0.0,0.04,0.0,0.001
+2026-11-30,uta,University of Texas at Arlington,0.0,0.03,0.0,0.0007
+2026-11-30,utpb,University of Texas at Permian Basin,0.0,0.04,0.0,0.001
+2026-11-30,uwyo,University of Wyoming,0.0,0.18,0.0,0.0039
+2026-11-30,whitman,Whitman College,0.0,0.09,0.0,0.0019
+2026-11-30,york,"York College, CUNY",1.17,27.02,0.6626,0.5859
