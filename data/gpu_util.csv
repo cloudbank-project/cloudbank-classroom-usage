@@ -483,3 +483,8 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-11-30,emich,Eastern Michigan University,8.833,1.542,0.871,0.0,3,2
 2026-11-30,greenriver,Green River College,2.417,0.292,0.01,0.0,0,0
 2026-11-30,york,"York College, CUNY",0.583,0.0,0.0,0.0,0,0
+2026-12-01,(no student),(no student),20.167,0.0,0.0,0.0,0,0
+2026-12-01,clarku,Clark University,27.292,4.708,2.599,0.0,4,2
+2026-12-01,csusm,CSU San Marcos,0.625,0.0,0.0,0.0,0,0
+2026-12-01,elcamino,El Camino Community College,0.792,0.792,0.743,0.0,0,0
+2026-12-01,emich,Eastern Michigan University,6.042,1.167,0.548,0.0,1,0

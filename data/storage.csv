@@ -254,3 +254,6 @@ date,category,disk_count,total_gb,usd_per_hour,usd_per_day,usd_per_month,counted
 2026-12-01,home-dirs,106,7577,1.038049,24.9132,757.78,True
 2026-12-01,node-boot,31,1942,0.259846,6.2363,189.69,False
 2026-12-01,other,100,1716,0.137673,3.3042,100.5,True
+2026-12-02,home-dirs,106,7577,1.038049,24.9132,757.78,True
+2026-12-02,node-boot,29,1592,0.192721,4.6253,140.69,False
+2026-12-02,other,100,1716,0.137673,3.3042,100.5,True
