@@ -516,8 +516,15 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-12-06,monmouth,Monmouth University,0.542,0.417,0.164,0.0,0,0
 2026-12-07,(no student),(no student),0.583,0.0,0.0,0.0,0,0
 2026-12-07,clarku,Clark University,34.25,16.0,14.241,0.0,6,1
-2026-12-07,cmu,Carnegie Mellon University,3.917,1.792,1.453,0.0,0,0
-2026-12-07,csusm,CSU San Marcos,18.792,3.708,2.697,0.625,6,4
+2026-12-07,cmu,Carnegie Mellon University,3.917,1.792,1.453,0.0,1,0
+2026-12-07,csusm,CSU San Marcos,18.792,3.708,2.697,0.625,6,3
 2026-12-07,elcamino,El Camino Community College,1.75,0.25,0.098,0.625,1,1
 2026-12-07,emich,Eastern Michigan University,7.0,3.167,2.55,0.0,2,1
 2026-12-07,monmouth,Monmouth University,1.208,0.083,0.029,0.0,0,0
+2026-12-08,(no student),(no student),13.417,0.083,0.06,0.0,0,0
+2026-12-08,clarku,Clark University,29.875,9.583,7.778,0.0,5,3
+2026-12-08,cmu,Carnegie Mellon University,6.542,3.75,2.79,0.0,1,1
+2026-12-08,csusm,CSU San Marcos,7.375,0.417,0.204,0.0,0,0
+2026-12-08,emich,Eastern Michigan University,9.333,3.875,2.548,0.0,1,0
+2026-12-08,gpu-demo,gpu-demo,5.0,0.292,0.21,0.0,1,1
+2026-12-08,monmouth,Monmouth University,0.708,0.0,0.0,0.0,0,0
