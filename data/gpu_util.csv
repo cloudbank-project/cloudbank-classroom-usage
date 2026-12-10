@@ -528,3 +528,9 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-12-08,emich,Eastern Michigan University,9.333,3.875,2.548,0.0,1,0
 2026-12-08,gpu-demo,gpu-demo,5.0,0.292,0.21,0.0,1,1
 2026-12-08,monmouth,Monmouth University,0.708,0.0,0.0,0.0,0,0
+2026-12-09,(no student),(no student),0.417,0.0,0.0,0.0,0,0
+2026-12-09,clarku,Clark University,25.0,9.167,8.353,0.0,5,2
+2026-12-09,csusm,CSU San Marcos,3.917,1.083,0.982,0.0,0,0
+2026-12-09,elcamino,El Camino Community College,1.417,0.0,0.0,0.0,0,0
+2026-12-09,emich,Eastern Michigan University,1.208,0.875,0.792,0.0,0,0
+2026-12-09,monmouth,Monmouth University,4.625,1.125,0.588,0.0,2,1

@@ -5146,3 +5146,39 @@ date,hub,college,gpu_pod_hours,cpu_gb_hours,gpu_usd,cpu_usd
 2026-12-08,uams,University of Arkansas for Medical Sciences,0.0,10.83,0.0,0.2193
 2026-12-08,unc-chapel-hill,University of North Carolina at Chapel Hill,0.0,237.83,0.0,4.8169
 2026-12-08,york,"York College, CUNY",0.0,17.09,0.0,0.3461
+2026-12-09,bcc,Berkeley CC,0.0,12.31,0.0,0.3285
+2026-12-09,boise,Boise State University,0.0,29.08,0.0,0.7758
+2026-12-09,ccsf,Community College San Francisco,0.0,59.66,0.0,1.5916
+2026-12-09,chaffey,Chaffey College,0.0,14.73,0.0,0.393
+2026-12-09,clarku,Clark University,41.25,2.86,22.5392,0.0764
+2026-12-09,cmu,Carnegie Mellon University,0.0,10.74,0.0,0.2864
+2026-12-09,csm,College of San Mateo,0.0,15.94,0.0,0.4252
+2026-12-09,csusm,CSU San Marcos,6.08,0.0,3.324,0.0
+2026-12-09,elcamino,El Camino Community College,1.5,112.38,0.8196,2.9981
+2026-12-09,emich,Eastern Michigan University,2.25,1.25,1.2294,0.0334
+2026-12-09,evc,Evergreen Community College,0.0,11.21,0.0,0.299
+2026-12-09,foothill,Foothill Community College,0.0,43.17,0.0,1.1517
+2026-12-09,glendale,Glendale Community College,0.0,5.39,0.0,0.1438
+2026-12-09,gwu,George Washington University,0.0,38.65,0.0,1.0312
+2026-12-09,humboldt,Cal Poly Humboldt,0.0,30.33,0.0,0.8092
+2026-12-09,iecc,Illinois Eastern Community Colleges,0.0,10.56,0.0,0.2817
+2026-12-09,lacc,Los Angeles Community College,0.0,14.92,0.0,0.398
+2026-12-09,laney,Laney Community College,0.0,4.83,0.0,0.1289
+2026-12-09,lbcc,Long Beach Community College,0.0,12.08,0.0,0.3223
+2026-12-09,maine,University of Maine,0.0,162.14,0.0,4.3253
+2026-12-09,miracosta,MiraCosta College,0.0,2.04,0.0,0.0543
+2026-12-09,monmouth,Monmouth University,7.42,4.92,4.0525,0.1313
+2026-12-09,moreno,Moreno Community College,0.0,18.52,0.0,0.4941
+2026-12-09,norco,Norco Community College,0.0,3.98,0.0,0.1062
+2026-12-09,pasadena,Pasadena Community College,0.0,5.44,0.0,0.145
+2026-12-09,saddleback,SaddleBack Community College,0.0,3.39,0.0,0.0904
+2026-12-09,sbcc,Santa Barbara City College,0.0,0.36,0.0,0.0095
+2026-12-09,sierra,Sierra Community College,0.0,0.22,0.0,0.006
+2026-12-09,skyline,Skyline Community College,0.0,11.61,0.0,0.3097
+2026-12-09,smc,Santa Monica College,0.0,10.83,0.0,0.2888
+2026-12-09,sou,Southern Oregon University,0.0,1.52,0.0,0.0406
+2026-12-09,srjc,Santa Rosa Junior College,0.0,6.68,0.0,0.1781
+2026-12-09,uams,University of Arkansas for Medical Sciences,0.0,9.04,0.0,0.2411
+2026-12-09,unc-chapel-hill,University of North Carolina at Chapel Hill,0.0,18.07,0.0,0.4822
+2026-12-09,uta,University of Texas at Arlington,0.0,1.17,0.0,0.0313
+2026-12-09,york,"York College, CUNY",0.0,24.07,0.0,0.6421
