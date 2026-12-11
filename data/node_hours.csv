@@ -322,3 +322,6 @@ date,pool,bucket,node_hours,peak_nodes,min_nodes,mean_nodes,source
 2026-12-09,core-pool,base,240.0,10,10,10.0,measured
 2026-12-09,nb-gpu-t4,gpu,36.75,4,1,2.19,measured
 2026-12-09,nb-n2-highmem-4-a,cpu,67.417,16,2,2.81,measured
+2026-12-10,core-pool,base,240.0,10,10,10.0,measured
+2026-12-10,nb-gpu-t4,gpu,57.5,5,1,2.84,measured
+2026-12-10,nb-n2-highmem-4-a,cpu,48.75,3,2,2.03,measured

@@ -371,3 +371,7 @@ date,component,quantity,unit,usd_per_month,usd_per_day,note
 2026-12-10,idle-static-ips,0.0,addresses,0.0,0.0,"2 total, 2 attached and therefore free"
 2026-12-10,load-balancers,4.0,forwarding rules,18.25,0.6083,flat rate covers the first five rules
 2026-12-10,snapshots,4491.3,GB,116.77,3.8924,"732 snapshots; grows daily, check retention"
+2026-12-11,gcs-buckets,0.0,GB,0.0,0.0,0 buckets
+2026-12-11,idle-static-ips,0.0,addresses,0.0,0.0,"2 total, 2 attached and therefore free"
+2026-12-11,load-balancers,4.0,forwarding rules,18.25,0.6083,flat rate covers the first five rules
+2026-12-11,snapshots,4508.2,GB,117.21,3.9071,"732 snapshots; grows daily, check retention"
