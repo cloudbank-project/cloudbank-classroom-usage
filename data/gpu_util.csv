@@ -541,3 +541,10 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-12-10,emich,Eastern Michigan University,7.0,1.708,0.686,0.0,0,0
 2026-12-10,monmouth,Monmouth University,9.5,1.917,1.069,0.0,1,1
 2026-12-10,york,"York College, CUNY",3.833,0.083,0.02,0.0,1,1
+2026-12-11,(no student),(no student),6.167,0.0,0.0,0.0,0,0
+2026-12-11,clarku,Clark University,23.125,3.875,2.004,0.0,5,3
+2026-12-11,cmu,Carnegie Mellon University,1.083,0.0,0.0,0.0,0,0
+2026-12-11,csusm,CSU San Marcos,0.792,0.792,0.52,0.0,0,0
+2026-12-11,elcamino,El Camino Community College,5.75,0.542,0.307,0.0,1,1
+2026-12-11,emich,Eastern Michigan University,4.458,3.958,2.585,0.0,1,0
+2026-12-11,monmouth,Monmouth University,1.292,0.0,0.0,0.0,0,0
