@@ -548,3 +548,6 @@ date,hub,college,node_hours,active_hours,util_hours,vram_hi_hours,long_sessions,
 2026-12-11,elcamino,El Camino Community College,5.75,0.542,0.307,0.0,1,1
 2026-12-11,emich,Eastern Michigan University,4.458,3.958,2.585,0.0,1,0
 2026-12-11,monmouth,Monmouth University,1.292,0.0,0.0,0.0,0,0
+2026-12-12,(no student),(no student),0.25,0.0,0.0,0.0,0,0
+2026-12-12,clarku,Clark University,21.167,2.458,0.659,0.0,2,1
+2026-12-12,emich,Eastern Michigan University,4.833,1.958,0.728,0.0,2,0
