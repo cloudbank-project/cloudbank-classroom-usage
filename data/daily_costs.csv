@@ -895,3 +895,11 @@ date,bucket,node_hours,usd,basis
 2026-12-14,base,240.0,32.4298,measured
 2026-12-14,cpu,65.5,18.5087,measured
 2026-12-14,gpu,36.17,31.4576,measured
+2026-12-15,base,0.0,2.4,estimated:gke-cluster-fee
+2026-12-15,base,0.0,0.6083,estimated:load-balancers
+2026-12-15,base,0.0,6.7619,estimated:oss-cluster
+2026-12-15,base,0.0,3.8287,estimated:snapshots
+2026-12-15,base,0.0,28.2996,estimated:storage
+2026-12-15,base,240.0,32.4298,measured
+2026-12-15,cpu,48.0,13.5636,measured
+2026-12-15,gpu,5.0,4.3489,measured
