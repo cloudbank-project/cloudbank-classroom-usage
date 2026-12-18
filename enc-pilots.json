@@ -3,512 +3,517 @@
 		{
 			"url": "bcc",
 			"name": "Berkeley CC",
-			"token": "ENC[AES256_GCM,data:jBJ//Ddzn02IGXKnpz/rRXSSrbiHW081UJtq717mEwyfB1XKLxZylzS3ndIx5U6W+zNOwp4qPvnCTkYB9a1prA==,iv:3j7PAA1ns9QbSsJ6upebqXaSY7JYediPWJZhPhBeYrw=,tag:7m8fRMvgj0hJjafN5I6x2Q==,type:str]"
+			"token": "ENC[AES256_GCM,data:97isLRWTlvi3nMdhtRBUjrAXImqORSjvnPA5LRla7o8GlSl00tAEL1Rm6p5sO7Ldzpke6xnZglzSS+2pr+pnDg==,iv:x2YuJR9Frh6Kq4pwL/KyWfvpletym677tsF99UUQ+Xw=,tag:2dkLaIBvsJMAPMYyVYtbbw==,type:str]"
 		},
 		{
 			"url": "berea",
 			"name": "Berea College",
-			"token": "ENC[AES256_GCM,data:a3RjnfJ88QPjrn5wfMwBuXBL7sK015JdWNOiLL7c+5Bb1swrY9biopoYlC/YU74bjBxNi5qVjyRwnkeuacN/OQ==,iv:uwvIb/CmX+fjTDBzeAg5KzzRDDBXIFhK5TlADLE1IGY=,tag:7oXHAYo5eaQxSmZ7nI+XQQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:tqcmVjdiO+tM8Z29umffXLLNu1WdVwhFJSYKb9+7MCHvRqB4Euv7Qfhh97AuWFuHkCsSMMThD8d4SWUKmXg1jQ==,iv:jy+9amm58V7sazxSr+/foiMaS8fbiUSjywx6DtLxixQ=,tag:46oXZ3B355RJx0joJPrizA==,type:str]"
 		},
 		{
 			"url": "bmcc",
 			"name": "Borough of Manhattan Community College, CUNY",
-			"token": "ENC[AES256_GCM,data:R+DsHFVrjurukOK27onlJqVGQ/zsEtpwvVzHxZiP6lw1GDEm5JAkVGQNoSZkqjWcWV6zJn/vHVCBH3VwNvuQpg==,iv:kU+ryCV+alr7d1ZIHOwGgoYQpAYixIsvUrvZHeVgZ7w=,tag:1RH83DGJ02ZWJdX/1Ke5jA==,type:str]"
+			"token": "ENC[AES256_GCM,data:aqfHQBtfwXH8knmK7F2EDAr+fR0L0h7A9XXjZObMg3AVXs1ASb8jWaaFz8Qqh3SG0MMXg3Dh7IUqqEZk8swxkw==,iv:RkR6jnmncAVCm6v7zOTykqq/qRzrFSkngBQUU9u31UQ=,tag:jNSOnVuTjzTcndh/8pi7Rg==,type:str]"
 		},
 		{
 			"url": "boise",
 			"name": "Boise State University",
-			"token": "ENC[AES256_GCM,data:e/M2IiQICM2l9XKPLNN1La6y5mWpOFZQbZ6zmFskYjt2Pocuq/zuFxKFxD52FyvOGMvLfdXHGMJiwgcAZmZ3Vg==,iv:v/Ena0YCS4psCm+dwV8fuajZv4aJUrB0jjywvPYL6t0=,tag:4hN8bRlJVthFQH+FpFtHIA==,type:str]"
+			"token": "ENC[AES256_GCM,data:zyB47m1OGMGTXbELuveXHCQjCeiSjr/zSCE4nd/GC4D9ViXHpInXys7I28i3K5kVIUOOo9f6UdiiQx8DkZMvwA==,iv:VXVs81BIekcIrAk0npC8SlUZ0SCyRPtIY+49/o47Blc=,tag:qr4A8nXyGmxXQtKCwfCRTg==,type:str]"
+		},
+		{
+			"url": "brynmawr",
+			"name": "Bryn Mawr College",
+			"token": "ENC[AES256_GCM,data:FiTzY90Z9lM87qmn6HNs4KO64tbP3FhlW4fsQ8zvScm1/+XyI57Aw6agSKl7581/tswPG4MGrryPUxhpDgPVrA==,iv:Yx0FFAHExloMW3127S7zb9WYn1163WwP+0ofMWE1Pbw=,tag:6zVA6OtaQ4yWdE6N/OBmEg==,type:str]"
 		},
 		{
 			"url": "calpolyslo",
 			"name": "California Polytechnic State University, San Luis Obispo",
-			"token": "ENC[AES256_GCM,data:lXtILwLF4BrA5DJM0+W7wz+YY+2Ba7brQEbOlkcHur2IYLJiWuVhHbD8QhIG21nlu6mnuJGt+wCKKKIe4VzvtQ==,iv:JuCLJDxTigx8iSkBgwhud2rhu31L3+cjQShR61xlPLU=,tag:Hy4FbV3IfV6eJndgL1yH9g==,type:str]"
+			"token": "ENC[AES256_GCM,data:8xCTTXxzpdeVyXKO49cjHBCRVkT/7KAbPKXjSiCRb4NhtGL6DLP11b0jalm/zmrZKQFr+mcNpFy7wDmzLxLY8Q==,iv:bMxb15JvpLWyWY3bGXCfeamjC6izBr6ynIoBr6cbd6U=,tag:n7wIhQ0haFAWi6MMYhoSOA==,type:str]"
 		},
 		{
 			"url": "carrollu",
 			"name": "Carroll University",
-			"token": "ENC[AES256_GCM,data:fOKQ3jRq7tNpCcocEiuo8oft4FjIpEIyQP2OZr8Qw4vH2QEK+rUjTF2hvwAQEMly3PSf7lV+g/AtxjtwTLWmaA==,iv:N652MeUYVHm6pMW0AqGmKt+Oj7mmjzFmWLshEeSMTYk=,tag:lTncTiokYdGl1+oHHfuXCQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:kdzE0qF5Z0BlmzrXxqD6fm1JImykucoHTF7DRTJPVuawUA6xBZ6OMvEhbcgbsQEnQRS8I2NE6+C9RpzbQbs2ZA==,iv:hCGeCB0txcnpkxcRhPKEZWSLrCPPLaDO2+X2clZJpq0=,tag:FV6WJastH5w8Wv/3BmirVA==,type:str]"
 		},
 		{
 			"url": "cau",
 			"name": "Clarke Atlanta University",
-			"token": "ENC[AES256_GCM,data:dccSDtd74FMlsoVnb/wtu6EtRkA59A/IeX48xtqIh3G6tL7EHVtXVA1j5k1zVQKPtKcvbz/b6lWGhwNAJuesTA==,iv:iAsszDWLz5i5jN31+V44kV6B2KMdOmZTtgUTFj97vco=,tag:MPMvP1s9V8HOgYdevY60gA==,type:str]"
+			"token": "ENC[AES256_GCM,data:8OKakiZBdEpHLeyOfAgVZGRKgSKscIzyv1JSesTn2r6PT/LVGLaoHah+Y1gzqZGhXd4ukwKbFAhbFFLcfuO1Wg==,iv:mhhQmCTWOncqT91gf79iwobafuA6U5bmswpcMTyx9X8=,tag:e/a2gXdYdxzA83az8By/Gg==,type:str]"
 		},
 		{
 			"url": "ccc",
 			"name": "Contra Costa College",
-			"token": "ENC[AES256_GCM,data:wuRl8OR7X6pEFpe6w5ZhyJGHmr3eDX0d2jnRuiYwkSCinUCV4jEPA+R4zRVsgDWbSHDayYP3rpsv+ReJlxssoQ==,iv:eTzTftiB8CSHOH7cECmrSDwiMN4yBXE+sGtgA81FTBM=,tag:PTREiGaPlkQQYNsI578hTg==,type:str]"
+			"token": "ENC[AES256_GCM,data:haoDuQV+gE8aaY/DVOZK8k+KCxcwST2iskVV5wnmaI5OQdfzixk5wgbL0dhUHXGJD6X5+eTvmgG9g0jPcKnG3w==,iv:xhDQWQyQ/U8lv2UFILcLiKsTf1VNtEwaQHH31w9yjSY=,tag:7EbPUYxg0cqytD1Ql9uC4Q==,type:str]"
 		},
 		{
 			"url": "ccsf",
 			"name": "Community College San Francisco",
-			"token": "ENC[AES256_GCM,data:4K988If1G/HxdxXmAsG5cc5fsQJUX2VaJn5aZrupDqC3pp6LAZ0iPp+8TdQOIhHF6jginLsbMG3p8iCZLU5fVQ==,iv:VpdIIYy4zwkGgctQEgg1kXMxYrpoXz1SirKzEJq3JdU=,tag:kBRgpBQG4prmJ/V/5Vwr4w==,type:str]"
+			"token": "ENC[AES256_GCM,data:IgG2ZjWBuRVKVhIwPeLQS+qcw2yHCxssVrrgWC4A6vB+3GGHMQ0wEJzBMsRyC2Ll+RCMzfnhzhKMJEzHbLkDZQ==,iv:zpXiswNAed8F6IWwS/9I0tYNjgKc06oz1hbxmrq5+bw=,tag:/bEmfqxv3Y0tvePwrpH92w==,type:str]"
 		},
 		{
 			"url": "chabot",
 			"name": "Chabot CC",
-			"token": "ENC[AES256_GCM,data:fTT/YRWyOkM4S1dWBj69jyFStHzRwYhJc9QxdwRJekD2mwcn/g6hSMva18enRUKTKaEDeO3za8Bx1lNyetqH/A==,iv:ixRykSnqnzqef5qj/EVw6VqGaPdvHxfBHjT2NEsUF+0=,tag:AarAWySko6wLqXXzf84ktg==,type:str]"
+			"token": "ENC[AES256_GCM,data:f/RYSMINDvNF1PeSwNI1tGZpqqhvX3YxfHsvv5xO/Ebmh8vPtED1WFWoouqi7rpP+2MI/k4Kd9EKAzdNFk6a2w==,iv:kfK+cmleCW4R0xLkltQI1fbh/SE3PUe+D9Z5ETHi03w=,tag:I7yaC+iAWe2gYFRjdEyWSw==,type:str]"
 		},
 		{
 			"url": "chaffey",
 			"name": "Chaffey College",
-			"token": "ENC[AES256_GCM,data:v/L87ZYczn/6je7aHI6a/3x4vXQoAPH4RcN5licw8TSIAMalwUhIIC6ycBwnMaOpoMxY2h7/9Vv0Cif6+e3gZQ==,iv:jtEnDBWG2rGpnD+faEyMHRiHocVKWM0ygBnNwU/96tA=,tag:OFZnuilQAHGHXMu6ou2XEw==,type:str]"
+			"token": "ENC[AES256_GCM,data:C2VE+vR9CnfrN/AcVyQGNnxVDhwuN+5l0M4xoPHhQAgWSb2KfQIUZBr2z91hVmyTZzMd4HBYQcXAPJSoPBbWzw==,iv:Az3sd0ncxGUNgXXwv53qJzZub4Z2xHk7m4Zr0SNoW60=,tag:bwUCYxQ+29ZP5cm0qldKJg==,type:str]"
 		},
 		{
 			"url": "chaminade",
 			"name": "Chaminade University of Honolulu",
-			"token": "ENC[AES256_GCM,data:NmsUxzPWiJNNZidvt8lHAb1nRMcnp/kBiYVlTU5uiMt7zBRthG3OgqTLCMaLsQgLYQnOkUQaDbIXslpOaMgbIw==,iv:n1GOZ+EXDz1/81SB2hoUP4oQ+cw6j2NrXuXKe7GkcNo=,tag:L2tI30vkggE9dMjStp4low==,type:str]"
+			"token": "ENC[AES256_GCM,data:GhMyRp643JRmjD03uRjagDz6Fhx12lQjZeEGLMACbfxNbQOlfwgGeiKpnH2MfTSHVAJLrROYOkwROGlxvrSxDg==,iv:2dUa3RA/OJBw4aJayTGihtoOlBT8d449NBMtkzw2A4I=,tag:JMbwYLcYDnVTd6u1mTFgMA==,type:str]"
 		},
 		{
 			"url": "chicagostate",
 			"name": "Chicago State University",
-			"token": "ENC[AES256_GCM,data:yW8C8rqZcZTiiZgrgtZ0IQSmwxO2edfZOf5H/NwGrROcHcw1z1axNS2lw/4XSyk6eSirW7NwhnUuIQdA0Z9SUw==,iv:UYeubTY6C65hIHUfLpvLZrffP8pLppZWBN/227V/gqI=,tag:69ub6GqNAnSsR4NNxYW4hg==,type:str]"
+			"token": "ENC[AES256_GCM,data:qfZzPCAfQIXe2rJHa31nrJZjKnvpGo90H9XJmB7QA+mCsrP2ZuDO7/0Z6SaG8kD1fEn68/P/AjJJ6yznX/GpsQ==,iv:Xgl+8GSu0dvigEtZZUYai+khmLIR8bKqMbOgsOIeumM=,tag:9KAAnaEXKCJsN8mN4ar62A==,type:str]"
 		},
 		{
 			"url": "clarku",
 			"name": "Clark University",
-			"token": "ENC[AES256_GCM,data:cKn/yD5I5fyvr1ta17/aWlD4sZM/sj5Sq6vHRQ0TZIM/bXTgOvHOxEELmp/1FZ3rJQMd9OKgSHCLuB6fOnWeug==,iv:702arQkHHtevPOQadGXM0qHcxOl2wlVM4p+d52cdqJw=,tag:l2muBJEWxQjIWh0jyofeJQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:xruZjMyQvw1vI3OzOYArNn8ARWtUDD1SCeo4qv8R1TMPC+UDJ4Pub0uuGYJRgi6w/TMyye6GJfYp3TIX3D8q2g==,iv:H9r/Gm6omqFe6f5Ba4ROpqc0GEQP9ylAK83MjN8tkpI=,tag:8ks4C4mCtD3bWhcrxqTsgQ==,type:str]"
 		},
 		{
 			"url": "cloud-county",
 			"name": "Cloud County Community College",
-			"token": "ENC[AES256_GCM,data:2TpDh61XOfbDG8/LkEeoI9IwLn+CPmMpfbHlR22cKWWebvqvcH2XF2Yu1XtEN1HzCb4z+ueD/cmWRydx1qKFBw==,iv:3OsMOtrSs0C4T6sZJYaZD9jWoiwWzyC9rbKZK6C4wT4=,tag:uDtmfQ9gzUOQ9C9zHwxviA==,type:str]"
+			"token": "ENC[AES256_GCM,data:yjObeS2SvVq1wMKd26V3oUELWnFFsMZTW7KPQv9sWG5ysAY4OqtozcmDJDCrVcblAx/rGjU/9ywhiLjNekFX3g==,iv:CNIVLWsPPYtofYMZTdTUUiVxA9g6lwmXar8ekJ8BhJE=,tag:spw4NoQgNM0PgvYaNJPX2w==,type:str]"
 		},
 		{
 			"url": "cmu",
 			"name": "Carnegie Mellon University",
-			"token": "ENC[AES256_GCM,data:GEfcBgWxfgwyohi5Ls9U97d03P4XAvHjv6lscQCu+2jNsD67Vc8GewHcXElQ29mLdbxrlocPpzROWmVr5N4XfQ==,iv:o9rSVGZB89Qas5CLXtK9sw1G+0S9/SIGr5Et1wTYkMg=,tag:rx7lGLtdi1ds263Bqxtfxw==,type:str]"
+			"token": "ENC[AES256_GCM,data:eGGM3uj2o+hPaJATaniTumS7q2tnSxYYggxNroZ5U7HMWPmcZh0KtzsfEe0Ox/+bf+cud3yTv6OOEHIyn/Ieuw==,iv:jTFgTFoqkY/qxzE6msY7cXaISe1j0mldMFbLYTToqDE=,tag:HyeA/hZdvjo3ORjD4QR10Q==,type:str]"
 		},
 		{
 			"url": "colostate",
 			"name": "Colorado State University",
-			"token": "ENC[AES256_GCM,data:wloZwzUhfc4WhiPvACPl03d38xWEALuEufONvHY39N2JXNPHYSTTCifEMiM72ApgtCZSdoLTzSEzxUIpzD2NDA==,iv:YUyeTd/hBPvRD1NFXj0uvsHgsTY+2YPNUIMLYzWFjwE=,tag:0y1pkj4AH4crpbkqZ8r0CA==,type:str]"
+			"token": "ENC[AES256_GCM,data:lcx0jsKnC52E5CCP4TD8yIoXnPbWtQln0NrwzWQCES50D7U2DJOao9KANufqWdYCmX3oDwkMG8NQKeLe40LgJQ==,iv:odEER6XYvKKgII+ToHMiErP2QYO+7EuVUOUqz9/RlMI=,tag:MRvgWXr9vMWB7VTxLll+7A==,type:str]"
 		},
 		{
 			"url": "cra",
 			"name": "Computing Research Association",
-			"token": "ENC[AES256_GCM,data:l/aweFsgUIy1ZfseTVQuB/KiCtmgvpgEn62+OAz1oqbDJScNhHmtsQPpLChpzZUjZI8jd8kf7TiXwol/IgY/bg==,iv:tP9u+MyPVksl1Sk5Tgj2+u29YVuYYk2AxJjzHBt1guw=,tag:p+0imANtL1fcYKapcSw1TQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:73cW6yoreh8iYi+Tdy+2aTUUaE3mywU7ulTxqEekYAes+3S0D/G4MgunQg1nfd8MwEbjPfji5UlyUv4Cm8NQCw==,iv:AGNV18fwN13wfLD0Iggd4ZtxT4z60XyH3++KVKw4tBY=,tag:03MwuWWcgseEGfa28zk5Jg==,type:str]"
 		},
 		{
 			"url": "csm",
 			"name": "College of San Mateo",
-			"token": "ENC[AES256_GCM,data:sD6LW5JpAUOEMTT409hLIAJPY7OVFiX/q8H03J0r1Sz9PNW4D84YKI8YqTaYQ0LkDESv6cDuKigPZbMzONQajg==,iv:OyVk+l/cYzqVwi8aLLYXpY9XN66gKvLYOU2W0RXeLPs=,tag:D8dMBmS9VQSiQSjPC+GABw==,type:str]"
+			"token": "ENC[AES256_GCM,data:wWKxd0TAFImZYNAgkOge7GiU4sr5OpxLenVffPHuM0e/gsjKv1yuWPr6QefW2pxc8KmLgNSOstDbHw65X9wWDg==,iv:AEJHHv1daZhuTQJfIXq/klhwtgxOKlZeQRNKUCAcfkg=,tag:XVp5euFX+C7/f23RTApSjA==,type:str]"
 		},
 		{
 			"url": "csusm",
 			"name": "CSU San Marcos",
-			"token": "ENC[AES256_GCM,data:mlok4B67/L5WJkhHoN1yfm9PT7/k/jDjYvUlGsLzpEeROQGSCB6SqCY5fmj8J3gpnOXkoVXBGxL/ZmY9LLUw8A==,iv:iVZ/zbnj7jr0yuaY5EwcoDzbOBNXGF1hwuDaexO/tzA=,tag:dZZhXeTZAdg0CutAYU5wFA==,type:str]"
+			"token": "ENC[AES256_GCM,data:hKXLf7OuhCkeGL7aa1E0GpkCeLZLpRDR+r0ISR07Ooa7EZH/6nxzfWjmO8eWJtGMsBPbhBKoN14RMoZX75fQVg==,iv:oKour0HYNYbhEGziGPCTZj3i7Vr9SQQTiAeFThI6fSs=,tag:pHQ40G2OfAN0YEaLZDw9EQ==,type:str]"
 		},
 		{
 			"url": "elac",
 			"name": "East LA College",
-			"token": "ENC[AES256_GCM,data:pJrqt5RhJVcGHxk565JBIAIW4tQt45SboZgPwUZ8tLstmoE08xYApgFyuRQkjNzarCWO7AeqpaXEwqD7DJkYEA==,iv:6ein6YOidyKv7dgF+Z02lfXt53c1DWLAoLcNeBX3R8I=,tag:X2ucmdcj+Z8FlGZlTHeaWg==,type:str]"
+			"token": "ENC[AES256_GCM,data:Y3yIJ7/U/bvv1pZHMHK5AAyxVaDJP38vAIySm7zQag3MLptxQtAGEDHPBQrr2wtxtl5yg/1SG+p8Wo2Fq4GTcw==,iv:xBqxE50Uv6yh8gUcpwuZmNQEVDpQM/CCQxygnwzeSTk=,tag:PQT+UoDQ73887sagxVXmgg==,type:str]"
 		},
 		{
 			"url": "elcamino",
 			"name": "El Camino Community College",
-			"token": "ENC[AES256_GCM,data:BIfiaxgtdYM1+FVpCwT+x3+PIjd5b74dIx3Lb+eFM+aPd23N+pleNNncxa1th2l/2klVgWvmoM4h0mVAj+Jlow==,iv:/ijS3OMZNGC72xGkbrf7pRUuFNy+ZkFZ29ERZIBHJ58=,tag:TKF9Xa5uRcZPsBx2JIaGIQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:v/WNZizklihJa8aveeV4So+kJz9+en6I6bwrg8p5SljkBKDZMyWiNuxadepEvZdgD2CfGvMLOC/uSaXU3TJGYQ==,iv:7ct4sFnOioKGSN8y98xKpCxQfS31zcqptHO3S2azCPc=,tag:7p0Aj/6RzlWW4ww7NflTFw==,type:str]"
 		},
 		{
 			"url": "emich",
 			"name": "Eastern Michigan University",
-			"token": "ENC[AES256_GCM,data:DzWUx8CLsh3o9JgV83sZUNQmGUMHupITplld+sRG6wQ8gpHjmjzn6wXwuoXZ6Qy8i4s3TP4Nl1T4nnwbOh/G2g==,iv:DlCXRTO8dzPqmHyGuzMqS7S4VjuXiC8AOv8FU5QRBKg=,tag:E4GAMLHLn1TwEc2KWl9CIA==,type:str]"
+			"token": "ENC[AES256_GCM,data:LaPcv+YXuBoSoeCCYrgr7Dnnj7jcYtvtFU6XJOTnP/zn1eymh1IDytuQE1u3ELu+RG1NXz5V9mUvBLMiKZmeMw==,iv:aPL1Z2zLk4/aVtQmgLC0YcnhSDVkgE8M7AwwSfmfNFk=,tag:WPai8vKwCZJ08/qRi/wk9w==,type:str]"
 		},
 		{
 			"url": "epcc",
 			"name": "El Paso Community College",
-			"token": "ENC[AES256_GCM,data:Lsr+zq96Sni1q4Ro9ITbB460A44PcCo4UEmVx4p5ip5Lb2b5LeH5cmFOLAZJKf5b09DkPGOjRNTzFQ/lmmQZAw==,iv:CU3tGJ6uE9t/iUugk0V5IP4uf34g7hsL1tjW0Ddr990=,tag:Nd6aB0qtbmn1E35Zld+XGw==,type:str]"
+			"token": "ENC[AES256_GCM,data:yn/pVLXCExWYhhJWP7Y7TFvdK06utn/0N4Zng1D4qR8lhCoq9ov4rsEF9VdjYSWyc3XvlkLAZrXz6TpBi1jW/Q==,iv:P/7pvjGlBfPdmeOSasrd5OZhlY7TCrV1mAb+wpQbWx4=,tag:F1fQevFvm4BOBsbOC2qs8g==,type:str]"
 		},
 		{
 			"url": "etsu",
 			"name": "East Tennessee State",
-			"token": "ENC[AES256_GCM,data:tbQNDu++6AOvN78XcYPSbInn42VG2aoSziFjf7+Sq2RlLSPB1j0h7LUb4o6Y6uDLv3B0bbPFWNT7hGThoDi7+w==,iv:hDQpUKhgbbVxVEE3pTf+T8DZ5J4FB9g7s8IP7r8JCXI=,tag:YtpomXdJ4kDf0oofWKF8zw==,type:str]"
+			"token": "ENC[AES256_GCM,data:rW7wMbJcD0CGdOCA/5wihfwtMZSTlfiFEn8GIxwe1Rwdk/t9fkcS953qy42hC76fdiHcA5MXe/2rXG7fGOHShA==,iv:f+JD3farZ/0bWZXRgSBE2fwqOAm1ZFYC/dlRFR5DLWU=,tag:JJ0dcauWs/rtoRNFIpnVfg==,type:str]"
 		},
 		{
 			"url": "evc",
 			"name": "Evergreen Community College",
-			"token": "ENC[AES256_GCM,data:xwfRl38S30SfV6/qXM63PaWL2WmtDOYQWXc/VAwifSup9nKRfX11cULbvmqLz0tNC7s/BQ/XIRYUtbxz2cXWpQ==,iv:gMwmROG/HyMmNih8FAJqGWxVhf5i3kuEJb5PgCnTxgc=,tag:5Bk/w7kGZWZr+YCNBCNGZw==,type:str]"
+			"token": "ENC[AES256_GCM,data:+p4M61E8I6p2wRsPCT95O4p1jPp+UdxbHF1wtv89RdNMaR0FYJYA5gLQwBrQKKWuKczT0uLbVgQaTo37BrCbsw==,iv:n+1MWtmzVjHc8yWn7j9paKNomBdzAoqeWN7/8cnsOgE=,tag:jEkE0Jf10M7O5SX79nB2sA==,type:str]"
 		},
 		{
 			"url": "fgcu",
 			"name": "Florida Gulf Coast University",
-			"token": "ENC[AES256_GCM,data:mjJIfvxFGvpmBVH0ytDfhbHWIgXd1k4pIfzTs0TqY+4A7/B3KTDPQfXTIDKbJmxZThy2v/eJqi3EQ9WdG9LYjA==,iv:VbuXD1hGuH75bGAe2JZNXEi6KKftfpUzHQTsXe2k6xA=,tag:v7LGy+daNZrl50Rnxdr2vQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:xVk2puEVbAr26GvfkPFouTzw39G4erFNQXB1p5a6BF2oo48pNnjjc9KJqd6fHB61MFbJpYTM3ijGekOOCHGDwQ==,iv:uiEHsshv1V9Ga//y5whLfiY6C27GjYU9yK8Izm6cFIc=,tag:+i6AS7oA6ryK9hjUUkJWDg==,type:str]"
 		},
 		{
 			"url": "foothill",
 			"name": "Foothill Community College",
-			"token": "ENC[AES256_GCM,data:ZQ6hIWx6px/7wuCMlj+lBmGzvS8X1xTKT6ZswsjMHTKrKlKtcL6tcykQ2Qw+OG9hFu57DCx9CT7TK+li54uNLg==,iv:KelYOV97gyhv54n/jpEKqJivyaTGihoFJ/PNPPV1pz0=,tag:BxnNYC4aNZ7UtCvSQT9ZFw==,type:str]"
+			"token": "ENC[AES256_GCM,data:37CsUu3zrRATh/yQB8Eb7Jv9zBhhbIczdkJMXAa6ppdbL+qi1fZ6m3t8TUp2Vh3V/DxYfc4QKOulMUwJOC5UaQ==,iv:cDANIrTfloopywckrjOcUc61mDASN26EA8fUam72mFY=,tag:Zmg8H+yvswMPQvQpP+iHAw==,type:str]"
 		},
 		{
 			"url": "fresno",
 			"name": "Fresno Community College",
-			"token": "ENC[AES256_GCM,data:RNTFhizSiGldwt/JMgr/TYQ5Usa0KbegnKrQh3rQp39EqvF6GKT8BxAV5SM7Yn1y5JXpOkpHgIgqE2/pzVsQCQ==,iv:qkdNZDv6nA1KkMkoF4p2VvkAhrm3Nwe7LLYzs/2Sm9E=,tag:eqjpfBuiNrXzOAKhCeHpOg==,type:str]"
+			"token": "ENC[AES256_GCM,data:8CBerCd3l5GsRqN/VbOR5Raqny9VdQFmgCw8Gm3wtLsRBdnCJktZzBPql/BWvgE57j2EkOtzpRMLyU9nwlVZFg==,iv:mta3XF4PAj00jpGC+CYL3/4NyI7iZ5Ya8uZWU8Z5AjQ=,tag:D1UNMJLs6GW3+xR0x5woYA==,type:str]"
 		},
 		{
 			"url": "fullertoncc",
 			"name": "Fullerton College",
-			"token": "ENC[AES256_GCM,data:fSKe9FMwFs6VDHpLtxf5rIxEId2YuYyI82vjWrNa6ofjduoEKI5ab7GJBJikt30XgswTEEiODCk+ctbik6oT/w==,iv:/jxePxFE0On2/924KN+M08rLyd7Z/TGHkNJdmH1Ebis=,tag:sDeO33dUcF3g+7rsK4KVig==,type:str]"
+			"token": "ENC[AES256_GCM,data:A78sXNetA3i/yRiThafPQBkLtIpkA5rgFVFAraEFhsZd2uBH9umkEtvfTYy76ItdNWUc+Sdl/7KxnDOPheYV9w==,iv:nlavukomwCXtmxC+5TGMAqWYdmBFj0U4w5maENsIsgc=,tag:w9xnxuxnLBQrNWg91mT54g==,type:str]"
 		},
 		{
 			"url": "georgetown",
 			"name": "George University",
-			"token": "ENC[AES256_GCM,data:I+/xhRA7lhILa0D6yJN2BUoW4H43cxJEUlP7HZwfbmc9PSBu9oswhnku/S65nCdJnffTJtjzFaiFmJ9XlrhBkw==,iv:MP7OhCfypfRqKOttUEZ+Zf9xBAqssNvq/d0J5kajDMQ=,tag:xrxShsQlqQGyBfFDpcVF5g==,type:str]"
+			"token": "ENC[AES256_GCM,data:lbP5FUH6YhFYJL8Nea3HcSYOkhKrg4SGwqENqBPsZ3o1mWqE4ML7+QMpWzp9+V4eOd2Ev2kW9dswe8oSQsNzdA==,iv:HufQcHKh7iF1UUGHuWS0wD3t1xTaWfLTMsmAVnbLd5k=,tag:0Q6jh9KA1JiMoh6BAT0CHw==,type:str]"
 		},
 		{
 			"url": "glendale",
 			"name": "Glendale Community College",
-			"token": "ENC[AES256_GCM,data:r6Vfq6vB8Lxdtgw2JjpPmlt5Wfx49sf46DFUrVC+DvedMhfdHy53EcqWUcDPxQ06EB9yp/SVNZEgMFqKfz68oA==,iv:rGq9dSu0IzLuQOplLO2hjFKuscOGxDFprcjWo79ppVY=,tag:rZbItzrBDbtRwCsniYqbpg==,type:str]"
+			"token": "ENC[AES256_GCM,data:yT+zeq//SFZ4Cqttr3LfDxeBoaQUV0M0sn9Pql4uZyOKupftTz/bKw/UzM6HsRm9m7cXVQ+nuAXklGe1VJelDQ==,iv:gaDJlxapE2Yhx1MVRT+RWqCBq81xA1PjWSMFnc2//fw=,tag:VpFGB281JzGqFfmCo69s4A==,type:str]"
 		},
 		{
 			"url": "golden",
 			"name": "Golden West College",
-			"token": "ENC[AES256_GCM,data:LcL/3LPnYMYjUS00+TzFk6kB3G6j7oGh7dFCnVxJcXHfkWgfTPB4NEzzEcRSwGJayzXLlp6SN1n6UMXpHbOzsw==,iv:ZMgNcJVYSmQJc74Pi+pWAyV8jCB8+fu6Yuy9QDKB20g=,tag:NKTDXRrJuHo9hW/KNXBzuw==,type:str]"
+			"token": "ENC[AES256_GCM,data:PqOPcQxVTCxsEqilziZAu7a1GWgjonWaF1+m0xdo4b78FxCCDuNpD3WmFyy4kGzXedAEJzmV+F+uY3/VKJy0dg==,iv:YUtqhu15xhesmI+bghMzKnwDC++h56PfC3Wz+9nYgV8=,tag:IyyWQtC96HXw744FvceUnw==,type:str]"
 		},
 		{
 			"url": "greenriver",
 			"name": "Green River College",
-			"token": "ENC[AES256_GCM,data:/u9M25IEZsWwX/9qEsJAmeVzn3rIOluJ1RcBS1fXVvs9ezHxxauMQSLXNATr1dBJlcGi2Zi0MTLQjtpydPPlzQ==,iv:4/g8jek2lGQSYAQBrqA8BigF3uzaG9DTXheQ/OogKt4=,tag:f8EjNGhmsUL9Mn2TFNKIfQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:2XKfL649ff0eoiQ37Ib1gLuUx8rQub80zAM6KEX3Pdcc82msq1vNXFEvpG1QPhQhf99im7uvB+Lln6CQybfBQw==,iv:WhyZzRRIA6nW/jUIMRBddeB4IldaUsOny+0Sto/EK5s=,tag:Dk0SLRjQckFwPzMVF4uNrg==,type:str]"
 		},
 		{
 			"url": "gwu",
 			"name": "George Washington University",
-			"token": "ENC[AES256_GCM,data:ZirJVgE5TO1cUwKMW9rhRPZjRxQZEcvXru6lIritRsaNw26vZce5TPoT6fDhBgKdv7C/RVm+ayoPWUS2eobYpQ==,iv:9iQjkp8/tp2wmlNlnr6iWxgQUS/Xt/s+I81Hy+SyfJ0=,tag:b9HecsbW/l19ksWN7lKnyA==,type:str]"
+			"token": "ENC[AES256_GCM,data:Q+6tT06q2AblsdfySCZ59J//Ce6fvO2wqOlYKoIu1IdRedSvP4YjilYojusBM2DDIUZqCtVUc8iQxlQ72ayW+A==,iv:7wT3iiN2vKjhPuI0D2WtzYkmV5eqs9GeUuuE25e1vq8=,tag:a5aMSdIshIj5rVfHnZLNlA==,type:str]"
 		},
 		{
 			"url": "high",
 			"name": "High School",
-			"token": "ENC[AES256_GCM,data:5Cpm8JONkL1cFtrpQT1gbIye5BPnMkegYE1HOvqcMhL/+VWnuYsHNId6iTuV4Fdh3USXfT+wg5FxC88+phZ9YA==,iv:uscl6KP/sld+QedTC5uMBCW9+grJuxjVvyS3/rb6S98=,tag:YJ6n+4c89Jp+aqqxhBpUNw==,type:str]"
+			"token": "ENC[AES256_GCM,data:Sho2000v7emMwHcIIURHPHGK5AKdm/CZ3BuQFr/xJv0CXuWj/l20Ny4P1v4IJ8JOSnyow5PzzfHZJmadv3w2sg==,iv:uLXHQZEp3Gh9ezJP/XrX9MFfQtpV9wIR6OINxmYyz14=,tag:Gn0rJ8Ka9rUfN/UsezqVkg==,type:str]"
 		},
 		{
 			"url": "hmc",
 			"name": "Harvey Mudd College",
-			"token": "ENC[AES256_GCM,data:aC341S6bA9z0zMSy6332WA3J0gchFuQ7w6D5CWqQwieKoU+VpAZrInxAdMTQvqA04OyZJgp8zOQC+GL0VPcuaQ==,iv:DdhkHdZQowiDwvAgL7g4mkUeUAm8vKwP6Tv/Ym5aoic=,tag:40l9jzUsLw8I2xVSuLjsEg==,type:str]"
+			"token": "ENC[AES256_GCM,data:Glnm2/tUEOb0mdIDL6rXTujyxgqwAUPn2Dss0qL6I0Vd3PN6Zj51NnwLb824hWHdlwrCCPqzDUEKJFlNh2WCCg==,iv:q+paAqpw7f+dI7vuHoJQVrJC2O444V3DKtb7PL3X3Jk=,tag:O0EuCAsxrtqxnLrSpUrPtA==,type:str]"
 		},
 		{
 			"url": "howard",
 			"name": "Howard University",
-			"token": "ENC[AES256_GCM,data:MLQ3QM2zcUgMcdWuBMdp8me64vRzDzf0yTZCy4qo6ml2jXIcxoqOIpE3lVhsiadqP7WBw1wImXhZJXrMpdikhg==,iv:EKrL1uzeft9cC3Ay/qSQU0bnWWpW4xN+QsR6g0YvJ2o=,tag:KzJm4mLidTX7CTuHcKjn5A==,type:str]"
+			"token": "ENC[AES256_GCM,data:sL43mhtzuT8nY3FmRAurYulXU1jkVSMiJKAB6pRPXH1mwBxyhiXTPzUT55vWLurfkTl8ndumYTJJmscMgRc4bw==,iv:lbNJwgP7GUQ9QXYaq29+cK4EHL9YOpf0dFscBaySWZQ=,tag:qz9r5K8321KR2AdKuKno3Q==,type:str]"
 		},
 		{
 			"url": "humboldt",
 			"name": "Cal Poly Humboldt",
-			"token": "ENC[AES256_GCM,data:I6nvQ3EqDz4JZxNA5WAdiQtUbdpYaBTQp7/s1cyDjZ5FhOZdGv5rv/xkTob6QlnLxEeDpsINRO8sMsshgTzPrg==,iv:wyaUsqBlux6zSPDnSV5C0CtoGvyD4WtxKbsEQCTbus8=,tag:ZqpHJGtpMVSCiqHkoIa6wQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:0wq84veDo4v3fWqQGA+cG+jnOg4BK/2wCrY+jrn0lNBGZMAS8IBdPXa7QyOiMTBCtx02Y/YESCbaiktPfng+5A==,iv:rrXlCwidQbO+JtLRe6aEx4ixPZiSGjPlp71sVFauJa0=,tag:GlLrw5YZKHuCr6SIkEZTnw==,type:str]"
 		},
 		{
 			"url": "iecc",
 			"name": "Illinois Eastern Community Colleges",
-			"token": "ENC[AES256_GCM,data:p0GuEa+iaRhW9VSajo4NzfI9FSUnpezwo0YBRvODuDVyjqiN+fuMXlZ/PQyiW4YZgcJPwMzRFBCohTRBAE5chw==,iv:8gFnMvfuVgq2ku3kPPJnfzgsc/SeDVIoWYv2AeGag/I=,tag:BcrSxLrUGQ+r4Y4vfPlyAQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:zU8j29cDF7Sev2y50mNrllof8lFaPRTy8vnsjr2eUw14M0j36xtTdR7+4CmY1YJ14zilvEUb9HYnRd/yytEsnA==,iv:YTfkhR58H1U8t8d2P2ELFyNDhzwIPn9jUF6xJIk+m5A=,tag:y7Nrit4Na+NpraUzOE64nw==,type:str]"
 		},
 		{
 			"url": "iit",
 			"name": "Illinois Institute of Technology",
-			"token": "ENC[AES256_GCM,data:fUHSAKh6dQOtcL/IAvdj5Roc+VcMpbDJNp6LOAbAdwMcYvhfMa8IwI7R3iWEV+TJ8ZYtyZ2qty/Z+Vgcpqh+Lg==,iv:E1M86P90atI0ubhpwzXKN8dZPO5RPNgeDNEPmpxZFUQ=,tag:ia6DAtKjtJ4VpkbpfTnh/A==,type:str]"
+			"token": "ENC[AES256_GCM,data:KpZktiDfAbFoyv9k9aiVJLQ32fZ39KC4aiMyDrZDpQpiEiDjXBF32k3F1BfOGonYBWmA8HEv2GTeyWFsvBvOjA==,iv:K20TE/GysrYppRqUDWUNzAwb18gVMQiqEmMo7luPk4o=,tag:BN6aHDRhsuuYO71X5bWeeQ==,type:str]"
 		},
 		{
 			"url": "iub",
 			"name": "Indiana University Bloomington",
-			"token": "ENC[AES256_GCM,data:ASAtxlRBebsN+ZoTk//4g0k6iB46hu3I1ufVT7oUYe0TPk3F9iWu7h9is6GYiRgblGK+NJrrYmX96y/F1B6eUA==,iv:HNV6YNXiK1IbvXrzHr8d+ykbJ5NgtU3NGjxKSduJQDE=,tag:gXxmz3sx+TlbvqKxM4TrNw==,type:str]"
+			"token": "ENC[AES256_GCM,data:z9TYhBbl/prCrQR/KgOVB4lWpz4NDygAcVPVsf8rIynqBszBIbiwT9acixGNsgEIQVnfFG8c2Rh6VDoeMaufqA==,iv:GIYH5L2The8s0dG2GyOaG3bZoI0yZaKZr3q7X6WIgMw=,tag:8If1jpIa/o/qqZ9ZqyCm+w==,type:str]"
 		},
 		{
 			"url": "ivytech",
 			"name": "Ivy Tech Community College of Indiana",
-			"token": "ENC[AES256_GCM,data:0iMSqbB+2FIsU9KmOESAW9F3Ksp6FfiQjR7tvOQBLGUn5hsV5p38TbWIxDcOIDzyBgdDEL8ToIOy0nmBycb3mA==,iv:xUArGY91kJVawypFNjH5mLoyYuPNXR4oZhg1Dfg9nrw=,tag:Ehy1mDQ7W5wnkVl/pobjXQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:OvoTvS5ALloPKVE3kL6BJ9ZzW/w80dJaKwWP1XgYm541gkAy4j0K3vKZCB+IzLNaGKPJIFcYY5GXu4GrntEtBg==,iv:c4M3iiWR6rS042aE88dZdoC8Kl0QMtfKBI09TtFvoAc=,tag:s1PlszUGGhaSlpO+odjMbQ==,type:str]"
 		},
 		{
 			"url": "kean",
 			"name": "Kean University",
-			"token": "ENC[AES256_GCM,data:PsEGBhSyh3gLwVURnqTzuse8MB+qHz4x9kScVUsfe97nAXYPcyMAYsw0ztzT2lMTeHFgmGgqasi31//D9iNtJA==,iv:dMwt6zgavfHDX4TeccVjKt/UhRldEAkUaLBYufuRXCY=,tag:oL+gyIOLYCdIWfaLCdjepg==,type:str]"
+			"token": "ENC[AES256_GCM,data:sxxeOKExTpwr8AoEkjkRXBRvimySrkV7j9ZrpXHWVPDgaac79U9fE27AF25VA/fYR9qs6GBtLeiSyp8Adcr5XA==,iv:ksXo5r3kKWth8lnOu86xlM3jWUSyOeKM58pEgWMWKrk=,tag:fa8GJCL3TI5ufa+Bb2Mlmg==,type:str]"
 		},
 		{
 			"url": "lacc",
 			"name": "Los Angeles Community College",
-			"token": "ENC[AES256_GCM,data:TeqhE9tZTC8+ve4mSa6vd6+vKERudY3P5gfA7uPjEnnk2nIYvzZp91g47wy2Pg8Kx/T5WVS+bEWMo929ke/jTg==,iv:IHi/VPY0doybq2cpf142JU6zuizqytt1X+O6JkOPCh8=,tag:vilPbRVIVN5tnLBHC8aSRA==,type:str]"
+			"token": "ENC[AES256_GCM,data:suifN2o53NgxaX8iirOa2avWQzvv4aQ5VlE6mJ9DaCG3Fez9IoBKPMKg1cmpyOAZazhsreoeMBjK+JzvYDvMkw==,iv:sVNQXOBQkXnVYSX7IlSvGvrtHuUBpdOAhd+XM+y03YU=,tag:QEB9RrVSmzTUZgOF+iHXaA==,type:str]"
 		},
 		{
 			"url": "laney",
 			"name": "Laney Community College",
-			"token": "ENC[AES256_GCM,data:o7KQDgeyKjv5fzDzNRwIJWJ5mk78B9JX7emFF11LFdbXzVHvLCiMbFkDhOtGT10Ad79MCab1oS6GOF/3KW5zaw==,iv:As8UK7gb9o2F6DNx5zkAOJ8n8V5I04dJhXF1Xip2VEA=,tag:IiA4OtZrgwGhjsWlqH4hlA==,type:str]"
+			"token": "ENC[AES256_GCM,data:p21YPJfrV2n9jwOWtKnA7n3lmuDbj7P0t4mFKNNC3fLtqyOa08mEne09KYY/RSM8WaSA8tLmX1LUAfQkGaDQrQ==,iv:8N+TjoNJOqYGPj9+wN9gIQjpqVh4nQ7S5xkJ7dYk7HY=,tag:AbMktMa3q6tyBJ0x3aT2IA==,type:str]"
 		},
 		{
 			"url": "laspositas",
 			"name": "Las Positas College",
-			"token": "ENC[AES256_GCM,data:18EHg2JC6eLF9S+pDUPr9X81KTW4DXEZSd3F/EuyPNZ6cZfdyS+Xgc3c8yD75peV/5smh9dxTQlOphrk/Yiw0Q==,iv:10P8yMnMdWzb3h9MJiPdfPl+/Z3iG4BwDE8EEyQR7uY=,tag:wBDbHz02wOlsGny3uZ0aSg==,type:str]"
+			"token": "ENC[AES256_GCM,data:jlWhN98kaMONjf86akb4Z+9Axb1d3Vkf8ElQgKWSbT/gPY48vQwXNuUts/WQe8cRPHxvZOje2T391ZvpN7dN9Q==,iv:i+3lfBLHhyKUK7oT6SlGyF+1+J8DMUcgLiVhvKta8Bc=,tag:51JQX/Snv19Fp3Ez5pkWuw==,type:str]"
 		},
 		{
 			"url": "lavc",
 			"name": "LA Valley College",
-			"token": "ENC[AES256_GCM,data:xMdggiEeVSQnL8L3/Qw2/TOVjqpVzpXrn6fp2IbQtq8RhGPLYCpHurpvUZ77EIz8tDqh3N+zMmWsWGmOwq0/zg==,iv:AaTVnkk/TveRh7OOKTuzDMQnDw/4+lj/srZOz8GL/ac=,tag:Agmce1fIOAZ+hJFhroxLBQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:0tEVFoof6cjB1f5dynbUjyU5p/RuIEy7/HgMxxw8YN/3Re5F8FJRNaZAOXktOBJ8Xux6QBj/sdya4bbv2yNwJQ==,iv:GUtK0Q7OqiOFblHJN+8Fh9zhQwYD8joSJIJQ723Yzxo=,tag:845QkfXfDfOnehoCv9f/ew==,type:str]"
 		},
 		{
 			"url": "lbcc",
 			"name": "Long Beach Community College",
-			"token": "ENC[AES256_GCM,data:T64PdL4swS9rusFFotdZpjv/7odlLvmvB3lSml6IfLCqLKugvWq4brprTxfhfnk3LS4FbR0dbPuYjpXlsfDnvg==,iv:4xQGsxprD4pDIt8CDbhNOUX7tW4OjF+aLGpfSlRwEJQ=,tag:sToTAt3+t0icKkr6sDR+Zw==,type:str]"
+			"token": "ENC[AES256_GCM,data:kwMFoqUZxtYnSyZW/hATnDBjsWG8UcBqKIspTQCwpm4Q5kTijfAClKqODLsHzjxcrLsSWMGItJlq0afm+FNlVg==,iv:gKeWpSIa/zmSR/ySnub8SYuBnOvuWCOL6MFClybXtFY=,tag:lAq+2QS+ZOreQlyLqkvw7A==,type:str]"
 		},
 		{
 			"url": "maine",
 			"name": "University of Maine",
-			"token": "ENC[AES256_GCM,data:ZohkSIHAjAtyPTVYVtSx43vcW/17a19nLVJyk56yaojz8V1o/M24IXpRtKSH4UUMcTQase+KCFQss0tEAUOWaw==,iv:uk7ILNQ+mzO6+KRTnJhgSPUmrGk8vK4XwZ0hVPr6T3Y=,tag:jws6XOfY4inRkfs5PyBjRg==,type:str]"
+			"token": "ENC[AES256_GCM,data:OiWUDH9XNCzhcmQIIfyD2Hao8Lt2BuI0yN17Dn6Wp1AtInPtkMwTFmM/BZMAQ41yvnygjocZgNRelK1zAiqR+w==,iv:g6lfN6AfkC8DvvwSiwrvxjRIiMFMr8AXvN+Gt2YOll4=,tag:1L19sCtAm3sZebp8MDFjOw==,type:str]"
 		},
 		{
 			"url": "marian",
 			"name": "Marian University",
-			"token": "ENC[AES256_GCM,data:cssQOTLkhRdNuGc+iFswN7S2VrmToT1vPP/831msLT4YKsh6qBMCLmam9ie9SSlKKxPOgn0LM/yii2qauGDzSw==,iv:+tTEDKu8THSouoHTzPyGNnsrxcsJ5KTMbxfSzfjrjc4=,tag:2arWSV6gde8gpUxl3L5brw==,type:str]"
+			"token": "ENC[AES256_GCM,data:28v6IOP61dUmGt6n8CZV7JP/P0BOl5+exZrxFEvXYcGHxLhuZfeQDy/ECMufKlbJUw7ImxiwtseN8wb3SrWjTw==,iv:Yf5UanhfAxA6Ryi60l3cpYihq2LyfMNCIZj1XjXiRhE=,tag:Rk1ywOnnl07u+LRmORW5Iw==,type:str]"
 		},
 		{
 			"url": "mendocino",
 			"name": "Mendocino College",
-			"token": "ENC[AES256_GCM,data:rAZYq7NnhR4TvuXGYqptKoG20c3UNzopp+YTrvy0UF19xzFfhVfTzJshJvOXMTorBew7+9+kpXdadRiNM0dDfQ==,iv:qv9j1K3mfyoAZo5lnrBiBGD4tDicVFpitVfgbuTQCQU=,tag:UiRmo3A/65STrU8fWkiHJA==,type:str]"
+			"token": "ENC[AES256_GCM,data:mm6QbXYvbw3siK3WnK8QUKwwDYdeJaYtpniP81rut4EphjG5L31E268gkI8x+bDhyqFXXfXm57qx8hUO71co3Q==,iv:nPzUNiE2kVvlDqeYHr6yX06osED1pVppuZHEHeNaOYI=,tag:aferjEGueybAzsiBQDjNsA==,type:str]"
 		},
 		{
 			"url": "miamioh",
 			"name": "Miami University",
-			"token": "ENC[AES256_GCM,data:dKmZ/T6bZGJoFotCuY7H1pjafYpt5oCCpCfBX5nrVKbCFm6NdUkl+WQjtZYXLkv4JPMw/sOIRvDKremx/o+bfA==,iv:0gHReIPLElKy+00b0Ok5OpT5oYhcKUT2Af5xUA1aaHw=,tag:/am1lPwKvHQPFwSjXb7bCg==,type:str]"
+			"token": "ENC[AES256_GCM,data:7ccHnOv+iDbot99HP+pR9FG+T7UjdGlnzW5DEtkEtEspaYIyKSji7JwBR9yX0oqTFr41cf868ldeK+1GN0lTaA==,iv:9GNHsgjVqOUHVa6XzArwwrmJNn+8I5x54bexQwmbHF4=,tag:LMbJfiCMROpHtddtIks7cQ==,type:str]"
 		},
 		{
 			"url": "miracosta",
 			"name": "MiraCosta College",
-			"token": "ENC[AES256_GCM,data:dELanhkckdJsg8T0NlcRRD2EmysJ+qP8k7URN+fMthsprfRmFh3oNEBfEzmcwnqxV8t435HENOsZFVRMvjBOHA==,iv:Tjkj2SrXmQMjKVCYGlLKM0y/LGDMdvK+ZMNtQwT3gUk=,tag:rDl9p2CoSxj7jSXkpZ0Reg==,type:str]"
+			"token": "ENC[AES256_GCM,data:PBC/+FMa3IqUb9a6ThlN+g7/Tip+54r3TfEGrtTrriWJJDRf94iB4gE5CP4LW2Fd9WHA4mTAKf9L6b63RShJKA==,iv:UB+2wa30NH1czBty4psVQg39YcvIeLhJtI9XWsLTeJQ=,tag:1JlGpuDLW7ar+/nwMHYEXA==,type:str]"
 		},
 		{
 			"url": "mission",
 			"name": "Mission College",
-			"token": "ENC[AES256_GCM,data:pfa8b3SOalF4N/Zf7pDcNo6dCd4hZuuST6s01I6zmtG2FY+9wkmOlxNV49gjsG2Gv/99uHumAD9ZV9mN6ULk5Q==,iv:oRQR2N5j1a/5oLNjUtiP9r8IsOFovfPuLpE2U5FhGA0=,tag:fMxNnxiRPVMTc/BcGc8rqg==,type:str]"
+			"token": "ENC[AES256_GCM,data:Ytt/1MVmhZfEffpNRvPKxPt/FcCAmfXZTcJx8npNfKEBiR5lklhPylNYR0n4bzn4Sf56MHNBJIJAgtoMDoviZA==,iv:UbkeUVwhd47VA5CnVxMz4/PeBrT2Xsl+CpxuqCPaW44=,tag:S94Au4yBPgqag9R7XIQVFw==,type:str]"
 		},
 		{
 			"url": "mmc",
 			"name": "Meharry Medical College",
-			"token": "ENC[AES256_GCM,data:E421fbQjoyHfcFQWFPfSjpOA5JRMmqYAPJy4eBUE8U/NSo+vGHUTk1jvIj6WqgY+DPazIRQzKEB8QldldZv5ow==,iv:XXdpSNgKXCGkDGNIKDSHZpq4iy2Qnp5ylc4qDCCt+2s=,tag:mc5qYih1j3KlaD5jxowDHA==,type:str]"
+			"token": "ENC[AES256_GCM,data:lQXnrvK5zvTaGj5zRgn5tDzNnMj9A+SUHb03VRizc66cH7LNILM4qKZPMwi3eyu351ghFY81XmY/1zpH7S8tnQ==,iv:bU00QmjhMvP8NHQz/8pwyw1GKN/MoUusYMDC+P5G/RA=,tag:xe8mM8Fd/3xXnIVt6kX+/A==,type:str]"
 		},
 		{
 			"url": "monmouth",
 			"name": "Monmouth University",
-			"token": "ENC[AES256_GCM,data:QrTmLTE7ku/lxtnjwqxyP4+17w/R83kG+5lG1cjZs3B42A/wjyNgnd0OcFbkPo1TC0+gvkV/a1NLJphUgMreUA==,iv:FVoJFXsZBFq6Lw9oAAep9sOImDzninGYeyIO9NhIwDY=,tag:TBmZ/6jLp1FAP5EWzWEoLQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:/Iq5+XQu2l5KLP3CTVyaQX4B2qLXwas0xyXxfcaj3LbUB6OfoXsBMqTKpae/CFlxlgrovcwWJZqvleT30Xgt3A==,iv:zldnl2HOdndM+I6MTh7/RRSBGoaxqyxXWa0/6Urn4sc=,tag:FqkDG9khReVQKR5lFnJq6g==,type:str]"
 		},
 		{
 			"url": "moreno",
 			"name": "Moreno Community College",
-			"token": "ENC[AES256_GCM,data:obMDjgOjMiqjg3YC9DrWPMbKYGycxcZC1ckKHW+3DS7ryt0voHDIte2tG5MLcQ+l3FUf6kw/lgp12QE9rbcXBA==,iv:+065mEEWQN8O8+7zpruTJVKSUjukSL29fl082k6jK9U=,tag:WIoTFW2Wif8Hqe/SKuLCqA==,type:str]"
+			"token": "ENC[AES256_GCM,data:srQQznb3J5eMA+8oVuwhL75owLyyNA4SgSm6Rv2XTb6dF1bq66+HCc19aZCEvu3mh6zebZNacOfJWlPiWE5Uqw==,iv:2ESxfHB7HRT63hJElMjSGS0Yp+tDxQtbP640t2lEk6s=,tag:Yi2kTnhmt8rM5pwCMGF5Iw==,type:str]"
 		},
 		{
 			"url": "mtu",
 			"name": "Michigan Technological University",
-			"token": "ENC[AES256_GCM,data:xICzgFWtwinq13yYHEEZFZey0xQtRMTGZcQk8H4mF/vkPWV4XloGmUYAIHKIVblc3a/x0tL3JrhMudHJO3YsmA==,iv:JYCtwCWBsY7ESYqlAsp+oYhX94WhCwwoueY0EWXbFdc=,tag:cNc5i4s8mS+36LT68olicQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:lZ3mtQoyUJM0wZUF/xLoWH+C0kN320DcX6/MFsPt5RS+b5ai7umUf9twjjQMx7qlzNJl90RPSJQpFohiRZE5qw==,iv:Q7P846Lu7rZztgTzGT6Yw/KDIhbBFJm/68VZvHNzGN0=,tag:dNbMHWKGuMKFzM3KfQMTyg==,type:str]"
 		},
 		{
 			"url": "ncsu",
 			"name": "North Carolina State University",
-			"token": "ENC[AES256_GCM,data:NnI7TGQPDAZhe+lj8mLgB5wkgDfN5Z5i68dFPomB7RrnXJ7A6vhxtKacMk0YmVKQMV2kHS7V7KckTiBbhS6Wfg==,iv:2VmjNHCYg6NbTjVmdVyI7N6pN5o5uk84kbHN10cBK20=,tag:d/J65HEZK4C4EaFCILPXUQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:/VUCPr9RX6y+W/If+yClgD7kYHKyLdFTkblENWY83/BcZgzdJwbbwm4MVCTvNmg2ZDxsq+rSIPhw0goPDaKwbQ==,iv:e9ywC/YbU65NZ07bsbSg/+b8PEyvEr8vD+K09SntiEg=,tag:PJqaAoqOhw3AVNbSndHVTg==,type:str]"
 		},
 		{
 			"url": "nicc",
 			"name": "Northeast Iowa Community College",
-			"token": "ENC[AES256_GCM,data:sluoScucuCOi9pbsKr2M4MV7yxAJSR0QECe9SrZL1UqfW4erLhgXGa52X4cfLwVb1XIvGrvi4P26dF1zmMIzqQ==,iv:i/08lsv9Mg+Wyn+jEfrWevxg6LkWx3tkw6l5T1DbWJk=,tag:G9jo8fruPyLz+oKjiHtEAw==,type:str]"
+			"token": "ENC[AES256_GCM,data:k7V9OpVC/98LfXV+v9SjQZZpttrdSf1rU1b/mR+jprf3IY8AN/kBQvDmqaOnb+apID9Nt8ZeSj0wekhzX+Qdsw==,iv:Y1g9UeYjOqnG7+tbNOSTLI4En1A2Af5ZRyyL+OKnfqI=,tag:p2rBa4Yl8lQiTCiCPL4tTg==,type:str]"
 		},
 		{
 			"url": "nmsu",
 			"name": "New Mexico State University",
-			"token": "ENC[AES256_GCM,data:hdr8OfCbRIAX3mDVnybslKq7PvBKoP09fze6AKOsbeZNCabQ3p9KDa1L581woq4oMOmjhwYP02KEn2jOg6HIOQ==,iv:U33a5Cj86/yhUYq9Ke7fRNPT4SmeSEam4bKBOFgQNr0=,tag:Q7mb7m/secozhBWFVok8wA==,type:str]"
+			"token": "ENC[AES256_GCM,data:qFa6n97bfrWpLcfCQwG8j4jdDwcNy9lhU4rEgFWkeHiFa4h031ADoceu/QCNmjU6w5k8ofCy4/j9DMQn2/y0xQ==,iv:KOQcnuumkrCprNwasjOlc9buzX8OMn9xP9zkX9xJogQ=,tag:NpS+CjR2ve5zksA7rNB0xg==,type:str]"
 		},
 		{
 			"url": "norco",
 			"name": "Norco Community College",
-			"token": "ENC[AES256_GCM,data:LbD6heJKfgLkbqe9UJUZX3u6aPdpDD/9EYWcRG9Jl4ndbrDv6/yKokf/AhiCFqEyx0D+SfqmNwrRnJUGLTHWSg==,iv:TpT+IuR92IvPv8SlQzmu8hC+987g6kYk2j0Wx6GzkAM=,tag:4iRqDrz4U9kpwLsFfeVo7w==,type:str]"
+			"token": "ENC[AES256_GCM,data:Q/wusFjGi5Tafw8Nq+qVmfyqvPBtPjlhn5DVloySZvRzx5+BDUrrAb5ZGQ/lG1IE72/W+YKMn8Gg7B0eB44QCA==,iv:lx4qODtGtzteeSDuJW+9NF+lOr5+StbaRVydHOUR9+Q=,tag:x+/RkmVJ+dhY6r+pi4DUCA==,type:str]"
 		},
 		{
 			"url": "nova",
 			"name": "Nova SouthEastern University",
-			"token": "ENC[AES256_GCM,data:oTz0HMoS3zQoSbb7nIlgrgqHmNgOz1m2SxUhbm7nau9w97gGGWYb0k8fFTVcih6dZJP7vJEAHixRuZAWAxvVUg==,iv:nBOp9O00FF3p4+STZ2QhPF8xgDE3TC1Bu85XTcQXJPs=,tag:C/8xVWoNxzOe1g5vV1dakg==,type:str]"
+			"token": "ENC[AES256_GCM,data:ZtSaIL9qJGW+5iBHj4zdbL4OBHumuJiPjkvfyUMUngM8W7TOmAR6MgzAl9XSer7ZeS8u26JXdIEiwtkCu0erQg==,iv:/qBf3awH9IUacY681uwUkUykR+99l3BnVtqA5XPGz8I=,tag:oHL+cowKTccWUBur283Y3w==,type:str]"
 		},
 		{
 			"url": "ocu",
 			"name": "Oakland City University",
-			"token": "ENC[AES256_GCM,data:EbnkoLFW+JHooTVxNWDy5nF7K1aZVJ4W3/qC2ZmMi2PmrwkJhOMcUFdHqov5CRstKlYrAnUYiFBLpNJqVwMbEg==,iv:0JinVVEGrU9ApR4kvtRubqMay/mLcXyOimA6klLsOhs=,tag:nUkyePorGHu8UX6q7aQSMQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:ZUlRM3ESAhIHiD9d+uWjYIilCSw5bKlxNtbwx9Ve4Hnt01g7mFn1wXybS3wBrqhmCebZSpnnvkba8C1aa1GQPQ==,iv:oYVZITNSVNFsAaP6qFFOGQtgfor4H+MHBbvERAoTZ40=,tag:ZMUg4jxcp3eJs3nfUZAqxw==,type:str]"
 		},
 		{
 			"url": "oit",
 			"name": "Oregon Institute of Technology",
-			"token": "ENC[AES256_GCM,data:m9sb8WMX9PQr6kc09hlfSl6uxdBjc0ErZ1iwXarKhtB8hj5xnfmnXj5Bj62AFbd56dse5Yyi2Jn8uwjhbKglTw==,iv:bvcvEf/QXzMviWdWSayVNnQbOiD49848hUImHh05adw=,tag:jFhlJaszWFaOnv7JB8epvg==,type:str]"
+			"token": "ENC[AES256_GCM,data:3E4Q/lcTbVMJjrlTIPBsQes+PzzD2i0lMhO5uMpDalo6/QP/YLHCxd9++a/wMh6xwx9tlU6mo/6lhUGn5Q5QxQ==,iv:4P9zamvcUUt4QHcHsj5zMKlJnku92aiTECRUpj2KZPo=,tag:xRIabMdBtF7Rmb4NjLvRsA==,type:str]"
 		},
 		{
 			"url": "orangecoast",
 			"name": "Orange Coast College",
-			"token": "ENC[AES256_GCM,data:2B04hHrvWuz1Ew/UeHsdP/baLXjVWDCeuXIo8oulmvCv68Cww/0fWSw7zhEw3rXO8R0dCr2AI3Aujt8yfivCLw==,iv:BiEMWSVtoyPf3qJDjPhKJIMweyjtSsjF++ry0m9lOr4=,tag:x4EOvQyx0kClchtwaNtsaQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:f7xh1ZpVoMOCf2qI2DL+Mv4psLH8UnYOxpohY6SR1JuwavdTIzU44ZP6DnRCX7g5roWFRw78xP/NQx+P7z4Ulg==,iv:AeN2aJfFNff+UaP1JH+7ATHLqHyJ1X2fyOi2cgpGGjc=,tag:5pWVCqRS/YA7j1dTtInK8w==,type:str]"
 		},
 		{
 			"url": "ornl",
 			"name": "Oak Ridge National Laboratory",
-			"token": "ENC[AES256_GCM,data:oJIGqqCqGFgfvfd1ZIZxui+abHOQc442+ZaKN8g3FlDGqzplN6PV3nVEBVB+dyrx93enNTFZ8f6VkjzO9y5h9A==,iv:+9/HSGb7hn4FgUO5tuYU3xI6NKQHJVqDARnntFYSSqA=,tag:H/p3p/CnpLcFILxmat80Dw==,type:str]"
+			"token": "ENC[AES256_GCM,data:Mn93bmK1iSeZDRa4kRq0/39eOboYUuapR+XklzlvSg3Z5s8106UluK6gQjM99zDmytr4HDl8+vbUTxJraHa3hg==,iv:i3CA8gzrAnn4Ps9Izj5rOtSo9mqbpuVyqXMW7DyEDmo=,tag:IFrUVbPMFr8o741p2zX25g==,type:str]"
 		},
 		{
 			"url": "palomar",
 			"name": "Palomar Community College",
-			"token": "ENC[AES256_GCM,data:bJwQoFELj1avG7doKMYQCuGguulW32/GYLjtorf3gLQid/MnycBfpi79IzIHqDLzOAj5t+QUeBNlE4mTMdMJsA==,iv:9i+sqaksJfmNwc3c37sKUfq5LoLIask5AuoPFr3VI74=,tag:Slk/CgfoDw2QMWCkUicRlA==,type:str]"
+			"token": "ENC[AES256_GCM,data:RY3WnxFnpCs3NYCS7iEbDbc/FXa+SiuRG19e3jVLOqKvB16bsIVPx7Kya32uDVOpkiuEmWfpBqF1aSNy+Xv9dQ==,iv:7Pic172er77C+MHNQfOcAn2lyswDDy7/BTPx/GncMLs=,tag:odluTMDzq1ebHhiFbTXkxw==,type:str]"
 		},
 		{
 			"url": "pasadena",
 			"name": "Pasadena Community College",
-			"token": "ENC[AES256_GCM,data:2OlTPI2m5MJTPWhE7oTaQ6JOpwZFFbUR4gFJvWGoFKi3TmwVLuAlk9MHWh0z3EpcDyPr3mVE+UQhgp0gaeWkLw==,iv:sT5DuR77dxiI28Zk9hKeIUzTOQ37AFOjaGjoX4lopaY=,tag:OKewDXum3Q9+UCNOT7xtjg==,type:str]"
+			"token": "ENC[AES256_GCM,data:mcWZdbxFLrSTHQcUuOh2RyA5smhTVsnHl1y4xKCXa1HRWZnNueA6FfGEjhv5sykgExiqnz31i425YVdX68b1PA==,iv:OdBK3/sQajtPIM036h2xnNI/gbnZCYZyEKIr5UqfWg0=,tag:1EbjY0uGiWXd4N8dcqRm/w==,type:str]"
 		},
 		{
 			"url": "psu",
 			"name": "Pennsylvania State University",
-			"token": "ENC[AES256_GCM,data:qt93P7FQw2UiWQau8myfxIgeboV0xOYaQJaRSiTyGM2gA4djM4TUb9QlnucyfPqdjdVk/kq7QTo/gL8zuKSRZg==,iv:aaDGvvFz+NEkuscPH17SrQJTouxuiGcwgsTVuzc8JNM=,tag:Ej0+Y90oWVOAEH23BH+mFw==,type:str]"
+			"token": "ENC[AES256_GCM,data:Gc6ieLi0THO17evspRUxksk6xKC87kFB8fo/bTOEr31Q1UB2b2JPfsbW9PE0DWtP3D0E0VB0ipJBsSMGMuJU5Q==,iv:hWCjk0vFtawsIXqHeqwGdI6f2UFFuwIyfnRL5G4dLYY=,tag:9S/JU8q9I2WiIAa8MEN0Tg==,type:str]"
 		},
 		{
 			"url": "redwoods",
 			"name": "College of the Redwoods",
-			"token": "ENC[AES256_GCM,data:B6JkZkh+A8jeB+ASNqxFOo5fu1PXfoZLvYobffoQVhTL8McdZuHGJUFr3ZYmtYAdmiRqssgrdpDaRKBDrJshKg==,iv:7LIs1JON68NwKbay7mwTmkM6SJjXyiax8VEEUZAlsb4=,tag:7wXGQp9KaPLrjIYC8FSSFw==,type:str]"
+			"token": "ENC[AES256_GCM,data:2JQMRwqxolCO25BUVICLcfNWM6pf/2UIt32Qwh0HvqDRn3fgXPuLsNWfQFxZFMyWEkfOEUEUFW3RupZkYWz1GQ==,iv:HCkju2kAfEws2xvj9xZpqRZErE6hHBl+ANAK1qfOjk4=,tag:5E8py/dJTw2k+WXN3eE4Cg==,type:str]"
 		},
 		{
 			"url": "reedley",
 			"name": "Reedley Community College",
-			"token": "ENC[AES256_GCM,data:s2WIOGlNXA9lWAAVmezwkKWsy3GhFtUUVjS7Yr7o/jahYnFdFGI5tzcXaIVfTZdD7d21c1tQoFEqzRrRzQ0uaQ==,iv:PXc1q6WGiJKNgWp4WmwoZ2nsCSsDtxSrF/GDqWd4SYE=,tag:J0csABrrjfTubAZPGas4pw==,type:str]"
+			"token": "ENC[AES256_GCM,data:Dma+QvLSmi8PCQNhTItBaTyfK+33TrR2p1Hzscn2NnE0h1Jt3nx+f6KK7CGqH7gmeSvwPPoWE5kME8uM9ei8dw==,iv:SNeskX7dis+W5Vv5YF57cwxb6WZXXhbUhsTjrLvHZLs=,tag:L9eRk1K/RVBeHfVsdxR2UQ==,type:str]"
 		},
 		{
 			"url": "ric",
 			"name": "Rhode Island College",
-			"token": "ENC[AES256_GCM,data:tDHeL4ImUrx2e3CVaA9w5PXq8stNYLmHOAyT9UrK8LZ8OYhG03YMpWTFXqWYSrBUhDT9fznAYRgO2oTzoW2Qxg==,iv:vu2IUTeVklcettmDv65lGm/Np4B8mhNzzj29Lj92E08=,tag:K4iATc9ReneUmEtDmdu9tg==,type:str]"
+			"token": "ENC[AES256_GCM,data:TuXcWI09WzsxskdmViogWwjMQWPEqD3VZP7mlkuS7XZIeA3yyRy9Ggj7jz7fxRy0Guhb1h/y8JGkZMpyIhSTBQ==,iv:VN4xSPIesvZUJcDiZbVGh4S6L53pl3cBU1c9v6O+CJk=,tag:bC3+CLqC60nm8n8KRy+1GQ==,type:str]"
 		},
 		{
 			"url": "riohondo",
 			"name": "Rio Hondo Community College",
-			"token": "ENC[AES256_GCM,data:h371mqgj88RPM8ooe++5HTE0alqAlUOuRseXJQYKkvdOk0Ff8rgvjHRKCTjSBPXRiFuYzlxCuqSfNmJ+gizHFg==,iv:Wm5md8Iic8uj1/ZTlTSYE7mSAmgtb/lbKNn9j1kkGn8=,tag:56okgXK8UG4IWPGmpguLrQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:Nr7t61iGht0iZU7i+czmHbeVlbyiBhfQbVxThEjdUxCi1r2HsPdAm8IgL3wUGxwNHglku/vy4Q4lSgppXUIyng==,iv:W+nlrzjSM5ZjYV5HNdLuURO1iq3jmmkC/6Sp5+YMQPo=,tag:Jk3SkBpH71B73/ct02fMNQ==,type:str]"
 		},
 		{
 			"url": "saddleback",
 			"name": "SaddleBack Community College",
-			"token": "ENC[AES256_GCM,data:iJ3ixtvun1eEqDV84P4qj8gRuzUQroKhH24NWWtCltS8bUJiPz/Rk/4Uj3gNwD3sgVF9NHsMAQXH5S6fyUtwVw==,iv:+ov99Pe6efLBUV6Rh1cDMalxGlAM939mIzZttD1O8oY=,tag:n/R1IOTxh4QHOpdHw7U3zw==,type:str]"
+			"token": "ENC[AES256_GCM,data:oppXmB9IJHUY40qi4tOO6Pbmr6AW7xQW8dWd44GIzyijv3i0UAwggVQ+mRsreRmICII6nBh2DJ4MN8vddUOjsQ==,iv:yFA0TrjPeWZtnkgdjqStAR2TQAS85YF0cdiw6lsgUuY=,tag:VbTX1iqkzKVPgQpiBHSE2w==,type:str]"
 		},
 		{
 			"url": "santiago",
 			"name": "Santiago Canyon College",
-			"token": "ENC[AES256_GCM,data:Gm+eN6Brj9GhmD9Nrq/i1gG2rICqNu8mCQbo4IbnnKIqUTgiJextS3rVfmzuSwd5lF61OPwwCQEyFSUGBIOLUw==,iv:psTsgxvTyGHkdGOUQc4s3EJ/phV5/u3RciSzWbjhZNM=,tag:gLT40CoyqRYEDUkgTnUOaw==,type:str]"
+			"token": "ENC[AES256_GCM,data:5PTb08osA7i6+ZZq3JAcNGxeBGRtoR++E2OYU+H05qY1R0fccpgz7yXKmXy6/3NKCH9hRFaLwPWWmRWKNKMnmQ==,iv:Al8amlageubNsugtl6aUPTsvcqzzKieCi8ZoTNCDEY4=,tag:smH0VbK1xn3W9VrGMFDcWQ==,type:str]"
 		},
 		{
 			"url": "sbcc",
 			"name": "Santa Barbara City College",
-			"token": "ENC[AES256_GCM,data:IKZN+JzKwv1q1z1FNutQ6rJttQlqbXFgqL7yu1C9weCtvA3J0NmybYU2SteaM1o8Zchhqw8Fk35IEz1Jf4yH9g==,iv:FtvLkWAWpKQPKmTpN3Ur8tL41XX00l2ySQkOBoNM9Uw=,tag:xa5MlqNkv5psU6ZsReS7Qw==,type:str]"
+			"token": "ENC[AES256_GCM,data:A7pf+sNYppTySUimqDrI42Ba36wTV7Z4F1rM3SgAoGCZ9L1ZjZcJmkpF1Y1glHtpyOU6gooh3h4LSO63LTEsig==,iv:Q58v8K7Ex2nPDF1ZDaZx124uZP+uT+PTR08DaK/gMVE=,tag:C7jokhcVNLsYJ+QlGusxJA==,type:str]"
 		},
 		{
 			"url": "shasta",
 			"name": "Shasta College",
-			"token": "ENC[AES256_GCM,data:87/dKLOHEzo1npZBbcR5aJeArCh4cwh2v64J6/BPZmDKOpclmRMz59g5DlxtarHJhoWSocjiddkR+3Ccwp9vVg==,iv:QxfVIfPPJ1jVDW3mzXXx6WN1b3hicn6rnMs5G5YV7GM=,tag:fkSw8Xw6ABfJ0kobP+y3Xg==,type:str]"
+			"token": "ENC[AES256_GCM,data:vGDruuxqTZU+TwZuEcJ2Sfyb6QrmOjEXeyi0gF2O/aen/oZD27ihoZ9M0klmi/zmE8Ke5DAAHOtWrSo7gRSBbA==,iv:A2XgfDgLmqM7LTc6NmqXS9x6WfkzekdfZrFymXl1mkg=,tag:ql6Bd8Ug1l7QfSvRZ7fByA==,type:str]"
 		},
 		{
 			"url": "sierra",
 			"name": "Sierra Community College",
-			"token": "ENC[AES256_GCM,data:yVZvuFftM95Y2Uho+1AWb1Dl2ldss/zDwVbMES8F6WCtPgeN6i2a3klbubk+pIUqGSmcpfPsZjZcKKo7bY+K1A==,iv:B5hZIzNwvsMEs7Kh9h4ms63n+ZLVz03FpYb8wYTKUn4=,tag:K5B5zKqdWVQYTuRv3DPUzg==,type:str]"
+			"token": "ENC[AES256_GCM,data:xR+5LknzKH9gHMuam6gC2++3e0K86nL4HDBdNtkQ/DrAeJZWNGosmEIy9T72gcRxR6O091OIfSnM6gB0SGuAsQ==,iv:6ZP0FhnmRn6QN35CWHPUCHaNpkEHJmB8R2MsYsfdS7Q=,tag:JAB8GG8nuT/6c0HffYG/tQ==,type:str]"
 		},
 		{
 			"url": "skyline",
 			"name": "Skyline Community College",
-			"token": "ENC[AES256_GCM,data:RUrbG0GcGWGkRNQDyx/qkObqNgCTUWS1ymtE0TKCJ6qymNKOXTmmwnQff2qYCL3ZJhgDjLIX+S4ul+Drh5OVTg==,iv:flm8iE0Ad05Qg0CffO8hiaDXzVh6dkPHNVM8fn+IxbI=,tag:eSmpzuQv2snUZqNluh+p/Q==,type:str]"
+			"token": "ENC[AES256_GCM,data:qc3LmevNvSTAi9E8rCELvp74bRkK0kDF+Spnrbv7oz4rGACnIBGm8g7kkJ3gffzycWvWQBBLcudBZTwZ8B2fCw==,iv:/+6jue0IdekX3dMe77zeU57yyfYfGRL50iS0NbgjJAI=,tag:xokT6zaEa0fcWzn/PVFraw==,type:str]"
 		},
 		{
 			"url": "smc",
 			"name": "Santa Monica College",
-			"token": "ENC[AES256_GCM,data:2A2oWaHDH9QB+1AmN1ZfgXXx73zglJJPTmYypxCg3cGYFSO5yHTRWH0NDZaOExMxERY+OLHmxi0s67a6EvUvIw==,iv:hRLE2L47gQfzLU8bFyWrLMITyDcmzETE55DNcMQxT9M=,tag:wV1Cp1PJXokZby3rFDSCHQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:lMwnatRXfHiEZoiETGvZhUfpNlNJBeXZRzUhp13sH8JEEMBulcWJr2kM2uHC3zzi+kPzcuBY+9jIc08KMl8DMw==,iv:A5G4LAPkFsmw1pHY5gP/toZtf9FvcmrSvmx6nP5j008=,tag:/OeLapO6/nh0mQEwTlSpDw==,type:str]"
 		},
 		{
 			"url": "sou",
 			"name": "Southern Oregon University",
-			"token": "ENC[AES256_GCM,data:rcYpaj5wmwgcfgfJ9bBIMMmMaKmdIdWloE04GZP+MK54GrFgf/J+b877jxHwYsZiqB4s1KmF6wFFGh7x9YfD5A==,iv:aMz3RslHB1TwpR9dunIwdwt9XiNz74vzUe+b9UN9mrA=,tag:sMLEwNFhu2Zjz5NWkHBCVA==,type:str]"
+			"token": "ENC[AES256_GCM,data:e7MxMU4KHHEhAfO+If8VLHLBFwKWi6OKE9ZH+mCqhXl8l0VODZwm6aKG/utILYn+c9tJbvaAPHa38rhrqXj6qQ==,iv:n182kHSH38WAYpvaDmbe3FjG6TuFgQNttfTxeO5ryrc=,tag:LeADl3nHggohsfsSIMEN5w==,type:str]"
 		},
 		{
 			"url": "spelman",
 			"name": "Spelman College",
-			"token": "ENC[AES256_GCM,data:cEXNX/rYjTd8Kil7JbKdGaE/FoInJNE2Cv7QXb3riB6tVSmPLisBJvsqNp3CR+Ifx7TtGkZA0ib5TAzpyQhgLQ==,iv:yXluJKq4tdcqrCMGaG0AaJv19Q4ckAqyuNAssOBOWM8=,tag:Vtrn67CFLFVEb6e1rqHNaQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:cXJK/tnwt/k66oKCdRjKhcdUG1MOsKvOG3sQnU1KxlPqhp8TW7b6lSeq2fMoYGvYmGU7qg9spe3hdomJr0TFdg==,iv:GnkNfqvnfi9b+PBe3kqIxxXY/oSgMW3knR9SOwBtoC8=,tag:inUv44jheFGGl/Xlt7r1Ig==,type:str]"
 		},
 		{
 			"url": "srjc",
 			"name": "Santa Rosa Junior College",
-			"token": "ENC[AES256_GCM,data:fcla9D7/bu1pdAXgo4RerOWYmagTZFyXYXM1ORJnbcY/QeORsznp6ExlwSuK2rYxmEDEPy2hX7WKasxglomIYQ==,iv:JpAoIImSIGsAAaPwH7KJRZdRpvtqwJ2s2uBNEZOAgV4=,tag:/aan1B5qdgLvGHqNakHIVg==,type:str]"
+			"token": "ENC[AES256_GCM,data:RVmlYvYw1D4yibStapnb8FrU0/FFF+BxqDJXMuPnzcDaAbDQ/j045EB57BOjrpuX9se/qG0sqCxy/o4bjHztpQ==,iv:okLgLVcvzmdfcQ8jHoy252WeY5Q133bZRC6PGkOpe/k=,tag:Awe210NceGpaySfB/E5spQ==,type:str]"
 		},
 		{
 			"url": "tiffin",
 			"name": "Tiffin University",
-			"token": "ENC[AES256_GCM,data:ANuldIFKcRHkpdliTmdKIz3+P6fa3rBTrZM4mA7PlhyfhfC5jOxG4ST6fXaf7Z7d5Q2qyb9rL07DYtrKjEFxXg==,iv:yHSoAJFu+o29YHSXpZkXiVzUTuUAaVxAaDX88ZFiYVk=,tag:j0f+yXpjHrCebFXJcZB+iQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:JPgtVnEZGi4Wzwlh6+rk4eD69SV3GB9IN8Zj1VLA16Iab0gfuW/NwcfzIVcPQG528/8+bsu1zPdpx2v5inj/iA==,iv:jpmb9jB3j5Xrf28QKNQjZIr7tVbv3zHaAgxhT+qNMIE=,tag:mGcCkBvW7wHij7p9PlIOVQ==,type:str]"
 		},
 		{
 			"url": "tntech",
 			"name": "Tennessee Technological University",
-			"token": "ENC[AES256_GCM,data:bCfZN5kxALlBCHdqV0p2BjTtKf9YABS3+UhbTYBgLHcUOYkVvNlq0uWrhN4lF/9crS3MsJX4tjVcBOro9F3ABg==,iv:ZncBtVWYkcfOFmD14khvh62i7D8yZHEw02/gyngEd7M=,tag:GqdzhWXYfPdoAFR3NAirgg==,type:str]"
+			"token": "ENC[AES256_GCM,data:qh7LOOSxI9/YdUuevdiyWvzvJ2sKh5/Kbeir0e1MYpqRfdiaUTQ8h30IMD1TArpfwrti309qpknFRU+98BsfNw==,iv:rv47XSgpgHB/u5LDLFticbvUaTHPQeM9iOJFf2RAHRs=,tag:9e6A61x2l6XpJJM88rTDug==,type:str]"
 		},
 		{
 			"url": "toledo",
 			"name": "University of Toledo",
-			"token": "ENC[AES256_GCM,data:P+tkQbu79+zTVBaQ4liT+WOv+qdRpLPJHfoDYm/ev5kCM0OTb7bSH/DJc7pyoBW/MGqoLXZIqXaBaeUkhRV7Xw==,iv:0yiq9ymFA/H816r0Wt60I3hJsHz1/2g/2yg/Tq1URWQ=,tag:taS9Mcr8WXOHka6bv28cEg==,type:str]"
+			"token": "ENC[AES256_GCM,data:6ZkOjKZB+3LYy+TV2ppjKqZaZMyIsM2KWY3W/cAzXa2C0EmzVbNaOdTyjdMzcy7awYk5VfxS2z6jkvQ9sTvb0A==,iv:jnW4eYi0NR9WexP/T1RTdxhZMqCATvPErSW2ZKJWUOk=,tag:dZQlciREgI29i5wrnJpVUg==,type:str]"
 		},
 		{
 			"url": "uams",
 			"name": "University of Arkansas for Medical Sciences",
-			"token": "ENC[AES256_GCM,data:NZvNXhvdiLoBEl/+MojLe7FyTJ4ub8v01pwjqQFoxX3zCcvqrxhWD+BbdJET/BcW2XDaP2GDZoZgnJMaxNvrig==,iv:HLRUlSJ1QZhXXS/BfPwfbcTUNSicY4GLnll4tRcCdl0=,tag:TkP9KRloNFG2fsb/GN87yg==,type:str]"
+			"token": "ENC[AES256_GCM,data:iJ1F8UJdnvDXz0IelA8DVbExmCgJAG0E42dCn1DbU19Dg6mb8gRHe5eejylNvPRaDE0NvdqGztPMJAaOJ/gNLg==,iv:PMZIk75YU/h20fsqjaAEDYEjJVgeqF9wZsvStvjBH+Q=,tag:t6IIAoOrnjOcfdY4OQAheg==,type:str]"
 		},
 		{
 			"url": "umd",
 			"name": "University of Maryland",
-			"token": "ENC[AES256_GCM,data:zCWB4xHSwwxADZe+QTnY1zf+dqQO548qNxw1mQCBkA7o4b/etegiC45/wlRdC3lvNoZcYlTgmD2P+dgv1Avtiw==,iv:DXkeBcQ2dXcD5G/afxwiDLoiReRaqwo0sx/CQ5PdOj4=,tag:dG+WD8r9Ivcg7ANG9UGPXA==,type:str]"
+			"token": "ENC[AES256_GCM,data:HHy76oaGCEZu/rGDYqhPywP3m4qWH+x7XM7rPn8T+KIJzzJ9gYR3gdzpibhwhHoOph+E469EW9wz6NumYneDAA==,iv:EvVYv39FoSGnhuWv58oRD7fWM8xxn0+bS9Y1ZcqaChc=,tag:DsndcoLV21zHhmEBedQSHQ==,type:str]"
 		},
 		{
 			"url": "unc-chapel-hill",
 			"name": "University of North Carolina at Chapel Hill",
-			"token": "ENC[AES256_GCM,data:6GVIGEwO3fafPLiidMnUmbSRWXI07ZlVrGxy3f+pc8n0kEBLRfxmBIB04wh9IEbq2eWnkBvVIjsXsa/oFgwOqg==,iv:EuGwgH1xN8NG3KRzxQB8lwOi2hVPEl9xUYlt3V71QKs=,tag:4L/FdqYmLsUxQ3KNz12HwA==,type:str]"
+			"token": "ENC[AES256_GCM,data:z/cLrw64SfBE3AdN6YP45ccXgdefdwc1dbYkp+4wi2tD/xfzuU6Fgi6NyQYkV2GbdVVpFBM/SYFYDcJUGensSw==,iv:ndarvYbwLhEA6ocxwoJX2AoDlzN0URDZv9ATg1CV2cI=,tag:9XLe3yATnqm1oTxPD0HWMw==,type:str]"
 		},
 		{
 			"url": "uncw",
 			"name": "University of North Carolina at Wilmington",
-			"token": "ENC[AES256_GCM,data:ozXAF02Amdid0uNZ7JC/ywmaN020HZ8ddyNgAbd6s289IT0B1t5OJdzAhipR/WIrKfzjKIazi2VorRYE0Kbp8Q==,iv:GGxzOtdmwvua7YwEufEAkDskyntghlnhu/2mEXgEsQU=,tag:VLk5kVoBigh9AgMER9hxCw==,type:str]"
+			"token": "ENC[AES256_GCM,data:br+09YiXhrNrFoxCOOZrgamFYMgh5oFb7TuqDyLTCZY8GzV+eyGXS+1n9PclunzU6yLRxUT/gRewV35urbbFBQ==,iv:OY6nezdzDUc2FtLqXyyfJBjyQB2AKHJfwd67WlRVMMo=,tag:qijGXdqb6DrBCZn/Ibz0cw==,type:str]"
 		},
 		{
 			"url": "und",
 			"name": "University of North Dakota",
-			"token": "ENC[AES256_GCM,data:dCYJ91yBuwtYCe+A9yUMiR8Y1Dj2RNrXaVI5bQXSwaqL2Bi/eya35DXc5rPmV9zGW0PceVcL+TYwCFK2KDlQkw==,iv:My+uW/pRp4dzbq+Gnb/Xi9rPhFmJS3rNFxGI9nROkkc=,tag:TBbANJ7k/0F6GAejQe4A4g==,type:str]"
+			"token": "ENC[AES256_GCM,data:5cCWmPSiiDxxYieOhWo0hhjXrpaAonDwBqbOBbsoXsLNcXmV6TyWrjWpGyropx+r93s4mICB4blr4Qw6pFYSCA==,iv:Xo5sf8601h1iOfv0sbtrTW9YKnX19VIlwpTT6I+s6XU=,tag:sM0a+4RraI/1IKR5nIEAow==,type:str]"
 		},
 		{
 			"url": "uta",
 			"name": "University of Texas at Arlington",
-			"token": "ENC[AES256_GCM,data:RB2jvqJA8+RvilSKNzSvFMAhEZnEwiZRZQT+gAt3sIp7RNCkLO1YKKlt9J4LEni+FWW/TDaziW5qCcK6CdvAOw==,iv:0tNFvO/OjApaF+TfJqXcyOFd2UM+fBlDsycOFoAqjjY=,tag:+xLsEbQhyPEvL8Hlg4IaTg==,type:str]"
+			"token": "ENC[AES256_GCM,data:PG2CxvzM/bCLExLk/jIsG3BYFmMY0QjUOH2NFIHrSmqcrHOlQID/bRjm+HzHKcxPyZ2OGWflKzJIdCklYp2TCA==,iv:A7Y+7pK6UOKJId4GVGl9ePOHJoSspxCUO2cTcRu9tAs=,tag:3NUNda2hpBxt+nFdNgVqsg==,type:str]"
 		},
 		{
 			"url": "utpb",
 			"name": "University of Texas at Permian Basin",
-			"token": "ENC[AES256_GCM,data:N281KVph/q7DnEFe7+tPLwOkC4H73MiRt0tnJgBT1I+ZHs/bLc6UtImmAezm+ypnTNoGBy0XWeTT/4wpbUpL8Q==,iv:Mi9LqbXUHM1CkgK3tmJRvsYfc1DKmhaiy81DD3fApnU=,tag:N0Z7maO3Wj0hg4g/Z1vTMg==,type:str]"
+			"token": "ENC[AES256_GCM,data:s1lDdiwvf/v83pBWVljCUTCA3BJW7VbqDjFtLqkpgjumfbCqsaWY+1rHmNB+v05iRiDpsEUuUO3YZ0FUmVO+hw==,iv:o+HWZY4OLS0bNh22RH6jlUoBA11mZA95GIbNkYSgAgY=,tag:Hrbr9nKbhevV8nf7M21N5g==,type:str]"
 		},
 		{
 			"url": "uwyo",
 			"name": "University of Wyoming",
-			"token": "ENC[AES256_GCM,data:ifgWcfKo3MDsI2iRhkJe6HQLIDRb1lBN9fsoEWHkfXNn5CrhNC2Y9WP/+opFPYaK6tWQSNZ/ihW1oplWlhUCCw==,iv:fenTMSGXVgS7Z0Pr3lDurbuwf4onzJ5qG7FtSPjp7Bs=,tag:a/luy8EFouaPTmbMfXzV5Q==,type:str]"
+			"token": "ENC[AES256_GCM,data:cTJgrPqrdYVTpIJpXhH6kK9PQ8Iy69JAMaF06dhLLsZvshFCdeTvS8Vjiy3ySKXZg9u6uJLXRDrWpkhvA9L64g==,iv:DgA3stSPipZA0oaR7vr1IPT7s7qQPlLV+YSuo9lXTZs=,tag:lg8qo2XZa9qb2BDePVMWVw==,type:str]"
 		},
 		{
 			"url": "virginia",
 			"name": "University of Virginia",
-			"token": "ENC[AES256_GCM,data:gmeoN+3exGa4yW0AtGmlR/mCaVR9LOSEXXeV16iBkk9LMMuxtUeeVwKWVIyJDAdlXLtAtZnyYtxNfvhDF+DVzQ==,iv:2LJ6kjHQ5IYEakh/t2wbR9nsU3CnZrQqSrcYzSKlKP4=,tag:8DYuuquPWFAnUoGFEFjlBA==,type:str]"
+			"token": "ENC[AES256_GCM,data:HtZ+dxTHd8m+mu/CKnqSgX5Qpa0cCSkEFZhVjhlVX5YBmGhnYOX5nQKkNcO5zDWfEJ9RPR/HMM7cbirGZ22g+Q==,iv:o5UiGARS6JJs3d/lsF9wGb5fiitDHtKGQwjAoVnXFDU=,tag:cvM3aI5QyReXGObS0QPYgw==,type:str]"
 		},
 		{
 			"url": "wcu",
 			"name": "Western Carolina University",
-			"token": "ENC[AES256_GCM,data:IjenYPib3ON3zEBqnQDThwlohR9wOI0Vi2bU7W7AvO6cm9jqVuZLo+WArGCh2t8X/aHb4eZOEdC2WJCZ/ZyPJg==,iv:GFVhl296+67fBKvDYjgpX++gyIIW1MYHGcSm9twhrK4=,tag:Eq/P6UPqQJtiWOYxJH8vIQ==,type:str]"
+			"token": "ENC[AES256_GCM,data:XrplFZl1Pqlc8gtaiHPZQgvQyaXvTv87o0c+gslGwEguBMhf12EG2wwY4DQnth9QjhoabXSWGq/RBwCjQBqHpQ==,iv:LL8r+g7X/xNDqEqAINpf1BmnvfGHsS6Wag+56OiV0ok=,tag:xeHjiU87nUpUv5x5pXlkEg==,type:str]"
 		},
 		{
 			"url": "weber",
 			"name": "Weber State University",
-			"token": "ENC[AES256_GCM,data:JjoW2DLMn5p6d1gkB87gLtS3Y89AWHhmIWWe7KwrVGOyLPk1+hIDvz+gPGuYMIiFiib/dcGWEghhSwSfB3y9Tg==,iv:qelf327sSXTBt1ivs/HalNt4Rrx6vM/VJ+eYunblsuQ=,tag:uqzigSL7HAXqd1VcrKPXHw==,type:str]"
+			"token": "ENC[AES256_GCM,data:8aMIRxDW3ovNBnQkMfneW7/tCwjWecnqOLvYmyCRSEleodnIv4dTLHD50AfLvrvfrnsX1d7ibE2Q7gw56if5ew==,iv:gZr8kNuIEvRr/W/jSzhD6iYhdD/9MKIDQHLz+k4w2HE=,tag:HEZKKQmJoNEfm3dVPiPy3Q==,type:str]"
 		},
 		{
 			"url": "whitman",
 			"name": "Whitman College",
-			"token": "ENC[AES256_GCM,data:ig8nB668vlEdZrYBhqnPYQOcye5EuHLxVce/FTa+aOJ4BfevJSaUb58/NyjYkaiuoqMQo8ey7A5zRW5SyWT3pw==,iv:/uT8SvdrMCNUcwaPX5xb/ynq/AcsC1Qx7eb67i8a9mw=,tag:IqilcgAqWvK0PHwPJ+RmLg==,type:str]"
+			"token": "ENC[AES256_GCM,data:xOTFUJvXjkgkG/89cdygF9f4oT2LZM6B+jkN7MkQixOvnPdmTNUyYLPP+KCCeh09GQ8JUDQ/Bys3BBMflW80Ig==,iv:xPgsIloViOWRT2NzWvj4S5mdVoXW4M5ueYALEh2B2go=,tag:aX1lThcUO/xWHlAK7GEuQA==,type:str]"
 		},
 		{
 			"url": "wlac",
 			"name": "West LA College",
-			"token": "ENC[AES256_GCM,data:ID3ZGZz+yv26DxH5wgXNB6DC69weuPvYi2+wLFbauS2ER1B/BTyuU+SAroDVzJXlxbiyzkIAdOVuvGIMf/Un+Q==,iv:ZM+ki89iUkRzmHLtB/wC2YtISJDj7TfK29dm3pxoIQc=,tag:2uxvBFuAfrOhjG9cLnO36w==,type:str]"
+			"token": "ENC[AES256_GCM,data:9Uy57C5Pa6Y98PUJG/LBNNCGM68dwkFeH6cK2qgnnJ3hdMD/m7W2xF0kbOiSBkBQtkawygLEmBoDaCxQPiyRHg==,iv:Xy00n01YKWUpH8Yr0kaiF0s7AUy06THcD/CBPxZHmbw=,tag:8bqOs/lH6bNMJ6iHmhjl8A==,type:str]"
 		},
 		{
 			"url": "york",
 			"name": "York College, CUNY",
-			"token": "ENC[AES256_GCM,data:4790hihWUXOkg1PP6Jppa1WfgeM4VYKIiUcx0c4LQTH6uzdtTmitIJrLQ0I/oxyVWv7ToAail8dlVxtxaSx2rQ==,iv:HhSdokjVmRpOWhej5lbfCG9t6ZsUwMSA3egIJsX0tx0=,tag:4ofVKSo+m9OOGMlDTZoLKA==,type:str]"
+			"token": "ENC[AES256_GCM,data:aIy/QbG0/dd+NZN2wb5cJT0J1i/TcVZywQSSjSrfJOnLPQzn/pEueQzPzgxvmOQLpuywx5JzxGvZ2ULU8c8ZbA==,iv:dlW0bTpgMIFnL5MqS88URuoA1FHB4Ro29k2f1b7PYA8=,tag:3PouciAyzfEst0ZlGxoOnw==,type:str]"
 		}
 	],
 	"sops": {
@@ -516,15 +521,15 @@
 		"gcp_kms": [
 			{
 				"resource_id": "projects/cb-1003-1696/locations/global/keyRings/sops/cryptoKeys/sops-key",
-				"created_at": "2026-11-20T00:17:20Z",
-				"enc": "CiQAjZWTiUa9h8jommIcFHVLEIS82KyzEP6LsACmaC+eg9xCbeUSSQDTgEeKqAALmmRmPX/Bin8PqXmz/+0ihbe+gAW13PI+hgXvWNmm/Fn7A9iekPWigur/3UuHy3D/wskAV946uYVPedmBDAWxiG4="
+				"created_at": "2026-12-18T22:45:18Z",
+				"enc": "CiQAjZWTiSurRtOcON3d5ne9Hqbr/zOji1V836Cnn9m2YDkmSDESSQDTgEeK88zu8ReOa/Gp1xfP20PvBUdTf+eT6oXF8BEh7TlhyKgY89fVfJ2RcN2ATp8dZawXn5BTi2ITb+Wn9NR3Fj9gxiqyM/4="
 			}
 		],
 		"azure_kv": null,
 		"hc_vault": null,
 		"age": null,
-		"lastmodified": "2026-11-20T00:17:21Z",
-		"mac": "ENC[AES256_GCM,data:37+SqlQ6rGucpdDZLEr81JFzX77PHXdUwNEr4skSRZB06yORrMvpkHo9xRVPrCQjT797W9M3ULmumKU8aA1RHkIauJgswuaRUGq0eKak7A5/v1QRc/0QqAHvGgnYq0X2jyCKuwygTf5VNRIyyvLQUPXOrcvB5V/OkUNmnPysNuY=,iv:tU+nWbwS7xmZQRV2UZMHP9kt9r0/XSR5iyW/VAh2oXM=,tag:P2NwQ22X+xG/1l9lrRC15A==,type:str]",
+		"lastmodified": "2026-12-18T22:45:19Z",
+		"mac": "ENC[AES256_GCM,data:uYRPgkWjav37uejSJUE9yP8jchp60/psxzb0dqmYgVESaMwRMcv4ieTSjDnaX6o91JgBIzGeRNq2IGBfWmafNj5gDtOE9fNLedYswzpL9chYBy+HM/4qi2PJoUZJaq7h9eVQNQRtQYjMU4LzkIjCpmApWGT9WzSpVt1PcfEttTQ=,iv:6j0CH8h4m0i5dIgX84+d+xfs2HD9kzompQBehWEDl3A=,tag:zD4umQDI5Jk+BRMIMq8hIA==,type:str]",
 		"pgp": null,
 		"encrypted_regex": "^(token)$",
 		"version": "3.8.1"
